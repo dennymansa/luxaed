@@ -121,7 +121,7 @@ OUTCOME_COPY = {
             "kicker": "Автоматические ворота · изготовление · установка",
             "h1": "Установка<br><em>автоматических ворот</em>",
             "hero_prompt": "Хотите открывать въезд, не выходя из машины?",
-            "lead": "Открывайте въезд с пульта, не выходя из машины. LuxAed изготовит и установит откатные или распашные ворота для вашего забора в Таллинне и Харьюмаа. Подключим привод и фотоэлементы, а при необходимости добавим управление с телефона.",
+            "lead": "Открывайте въезд с пульта, не выходя из машины. Откатные ворота с автоматикой и стандартным монтажом обычно стоят 2 100–3 000 €. LuxAed изготовит и установит откатные или распашные ворота для вашего забора в Таллинне и Харьюмаа. Подключим привод и фотоэлементы, а при необходимости добавим управление с телефона.",
             "intro_h": "Ворота, которыми удобно пользоваться каждый день",
             "intro_p": "Установка автоматических ворот начинается с замера въезда. Подберём тип ворот под ширину, уклон и свободное место, рассчитаем привод по весу и частоте использования, затем настроим фотоэлементы, аварийную разблокировку и выбранный способ управления.",
             "local_h": "Изготовление и установка автоматических ворот в Таллинне и Харьюмаа",
@@ -132,7 +132,7 @@ OUTCOME_COPY = {
         },
         "repair": {
             "hero_prompt": "Забор перекосился или ворота перестали закрываться?",
-            "lead": "Вернём забору ровную линию, воротам лёгкий ход, а автоматике нормальную работу. Заменим только повреждённые детали, если всю конструкцию менять не нужно.",
+            "lead": "Вернём забору ровную линию, воротам лёгкий ход, а автоматике нормальную работу. Заменим только повреждённые детали, если всю конструкцию менять не нужно. Ремонт и диагностика от 90 €: это выезд и первичная диагностика.",
             "intro_h": "Сначала найдём причину, потом предложим ремонт",
             "intro_p": "Просевший столб, сломанная секция, перекошенная створка или неисправный привод могут выглядеть похоже, но требуют разного ремонта. Пришлите фотографии, и мы подскажем, что можно восстановить и когда выгоднее замена.",
         },
@@ -192,7 +192,7 @@ OUTCOME_COPY = {
             "kicker": "Automaatväravad · valmistamine · paigaldus",
             "h1": "Automaatväravate<br><em>paigaldus</em>",
             "hero_prompt": "Soovite avada värava autost väljumata?",
-            "lead": "Avage värav puldist, autost väljumata. LuxAed valmistab ja paigaldab liug- ning tiibväravaid Tallinnas ja Harjumaal. Ühendame ajami ja fotoelemendid ning lisame vajadusel telefonist juhtimise.",
+            "lead": "Avage värav puldist, autost väljumata. Automaatikaga liugvärav maksab koos tavapaigaldusega tavaliselt 2 100–3 000 €. LuxAed valmistab ja paigaldab liug- ning tiibväravaid Tallinnas ja Harjumaal. Ühendame ajami ja fotoelemendid ning lisame vajadusel telefonist juhtimise.",
             "intro_h": "Väravad, mida on mugav iga päev kasutada",
             "intro_p": "Automaatvärava paigaldus algab sissesõidu mõõdistusest. Valime väravatüübi laiuse, kalde ja vaba ruumi järgi, sobitame ajami värava kaalu ning kasutussagedusega ja seadistame ohutuse, avariivabastuse ning juhtimise.",
             "local_h": "Automaatväravate valmistamine ja paigaldus Tallinnas ning Harjumaal",
@@ -203,7 +203,7 @@ OUTCOME_COPY = {
         },
         "repair": {
             "hero_prompt": "Aed on viltu või värav ei sulgu enam korralikult?",
-            "lead": "Taastame aia sirge joone, värava sujuva liikumise ja automaatika töö. Kui kogu konstruktsiooni pole vaja vahetada, parandame ainult kahjustatud osad.",
+            "lead": "Taastame aia sirge joone, värava sujuva liikumise ja automaatika töö. Kui kogu konstruktsiooni pole vaja vahetada, parandame ainult kahjustatud osad. Remont ja diagnostika alates 90 €: see katab väljasõidu ja esmase diagnostika.",
             "intro_h": "Kõigepealt leiame põhjuse, siis pakume remondi",
             "intro_p": "Vajunud post, katkine sektsioon, viltune väravaleht ja rikkis ajam võivad tunduda sarnased, kuid vajavad erinevat lahendust. Saatke fotod ning ütleme, mida saab taastada ja millal on vahetus mõistlikum.",
         },
@@ -317,7 +317,7 @@ EXTRA_FAQ = {
             ("Можно связать ворота, калитку и домофон в одну систему?", "Да. Планируем автоматику ворот, электрозамок калитки, домофон и способы управления как единый комплект, чтобы ими было удобно пользоваться."),
         ],
         "repair": [
-            ("Что прислать для предварительной оценки ремонта?", "Нужны общий вид, крупные фотографии повреждения, место крепления и шильдик автоматики, если проблема с приводом. Добавьте адрес и коротко опишите, что изменилось."),
+            ("Ворота не закрываются или автоматика не работает. Что делать?", "Проверьте автоматы, батарейку пульта, чистоту фотоэлементов и то, что ручная разблокировка закрыта; зимой уберите лёд и снег с пути ворот. Если ворота всё равно не двигаются, приедем: ремонт и диагностика от 90 €, детали и работа отдельно."), ("Что прислать для предварительной оценки ремонта?", "Нужны общий вид, крупные фотографии повреждения, место крепления и шильдик автоматики, если проблема с приводом. Добавьте адрес и коротко опишите, что изменилось."),
             ("Чините последствия ветра, удара или просадки грунта?", "Да. Сначала проверяем, что стало причиной деформации, затем согласуем замену секций, столбов, фундамента, фурнитуры или настройку ворот."),
         ],
     },
@@ -329,7 +329,7 @@ EXTRA_FAQ = {
         "bar_metal": [("Kas varbaed on lastele ja loomadele ohutu?", "Jah. Valime kõrguse, püstiste elementide vahe, alumise vahe ja jalgvärava luku. Ronimist lihtsustavad horisontaaldetailid arutame eraldi."), ("Kas keevitatud metallaed sobib ettevõttele?", "Jah. See säilitab territooriumi nähtavuse ning sobib automaatvärava, jalgvärava, domofoni ja läbipääsusüsteemiga.")],
         "profiled_sheet": [("Mida sisaldab profiilplekk-aia paigaldus võtmed kätte?", "Mõõdame objekti, arvutame konstruktsiooni, paigaldame postid ja metallroovid, kinnitame profiilpleki ning viimistlusliistud ja kontrollime valmis aeda. Jalgvärav, sõiduvärav, automaatika ja lammutus lisatakse pakkumisse vastavalt vajadusele."), ("Kui palju maksab profiilplekk-aed koos paigaldusega?", "Koos materjali ja tavapaigaldusega maksab profiilplekk-aed tavaliselt 70–135 €/jm. Lõpphinda mõjutavad kõrgus, pleki paksus ja kate, karkass, pinnas, lammutus ning väravad."), ("Kas profiilpleki saab paigaldada olemasolevatele postidele või karkassile?", "Mõnikord saab. Kontrollime esmalt tugevust, geomeetriat, postide sammu, keevisliiteid ja konstruktsiooni sobivust tuulekoormusele."), ("Kas profiilplekki saab teiste aedadega kombineerida?", "Jah. Tänava või naabri poole võib teha kinnise lõigu ning külg- ja tagapiirile kasutada võrku, metall-lippe või varbaeda.")],
         "gates": [("Kui palju maksavad automaatväravad koos paigaldusega?", "Automaatikaga liugvärav maksab koos tavapaigaldusega tavaliselt 2 100–3 000 € ja tiibvärav 1 400–2 300 €, millele automaatika võib lisanduda. Sobivale olemasolevale väravale maksab automaatika 500–1 250 €."), ("Mida sisaldab automaatvärava paigaldus võtmed kätte?", "Mõõdame sissesõidu, valmistame värava, rajame vajaliku aluse, paigaldame ja joondame konstruktsiooni, ühendame ajami, fotoelemendid ning juhtimise ja kontrollime ohutust ning avariivabastust."), ("Kas perele, külalisele või kullerile saab anda eraldi ligipääsu?", "Jah. Sõltuvalt süsteemist saab kasutada eraldi pulte, rakendust, ajutist koodi, RFID-võtit või domofoni."), ("Kas värav, jalgvärav ja domofon saavad töötada ühe süsteemina?", "Jah. Kavandame väravaautomaatika, jalgvärava elektriluku, domofoni ja juhtimise ühe tervikuna.")],
-        "repair": [("Mida saata remondi esmaseks hindamiseks?", "Saatke üldvaade, lähifotod kahjustusest, kinnituskoht ja automaatika andmesilt, kui probleem on ajamiga. Lisage aadress ning lühike kirjeldus."), ("Kas parandate tuule, löögi või pinnase vajumise kahjustusi?", "Jah. Leiame esmalt deformatsiooni põhjuse ning lepime kokku sektsioonide, postide, aluse, furnituuri või värava seadistuse remondi.")],
+        "repair": [("Värav ei sulgu või automaatika ei tööta. Mida teha?", "Kontrollige kaitsmeid, puldi patareid, fotoelementide puhtust ja seda, et avariivabastus on lukus; talvel eemaldage värava teelt jää ja lumi. Kui värav ikka ei liigu, tuleme kohale: remont ja diagnostika alates 90 €, detailid ja töö lisanduvad."), ("Mida saata remondi esmaseks hindamiseks?", "Saatke üldvaade, lähifotod kahjustusest, kinnituskoht ja automaatika andmesilt, kui probleem on ajamiga. Lisage aadress ning lühike kirjeldus."), ("Kas parandate tuule, löögi või pinnase vajumise kahjustusi?", "Jah. Leiame esmalt deformatsiooni põhjuse ning lepime kokku sektsioonide, postide, aluse, furnituuri või värava seadistuse remondi.")],
     },
     "en": {
         "wood": [("Is timber fencing suitable for a family with children or a dog?", "Yes. We select height, board spacing, bottom clearance and the pedestrian-gate lock for the garden and the pet."), ("Can a timber fence be installed on sloping ground?", "Yes. A gentle line can follow the slope, while larger level changes are handled in neat steps. The method is agreed after measurement.")],
