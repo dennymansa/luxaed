@@ -39,7 +39,7 @@ def _cap_first(w):
 def _tc_part(s, lang):
     stop=_STOP.get(lang,set()); out=[]
     for i,w in enumerate(s.split(' ')):
-        if not w or w == '&': out.append(w); continue
+        if not w or w == '&' or '€' in w: out.append(w); continue  # keep price units such as €/jm, €/м as written
         low=w.lower().strip('.,()')
         if i > 0 and low in stop:
             out.append(w.lower())

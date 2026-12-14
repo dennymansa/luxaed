@@ -1,7 +1,7 @@
 {
   "/": {
-    "digest": "cd0aa89f64976cae09d3ebae2864c041a71517e49a9259c4e1cd865346c1b9cf",
-    "lastmod": "2026-11-17"
+    "digest": "ae7b506dd765eb3c539bd921e5780612be06cb40727b25c609ec886c3400618d",
+    "lastmod": "2026-12-14"
   },
   "/aed-naabri-piiril/": {
     "digest": "ec53418060ac39d89883a181144fbca057fe3fa6a0f6e7b56646b0c26a14856e",
@@ -24,8 +24,8 @@
     "lastmod": "2026-11-17"
   },
   "/aia-remont/": {
-    "digest": "f0619bf44ae5c149a90fd9edbf93a5074047edb3b9c59d3d27a3750ae03d872a",
-    "lastmod": "2026-11-17"
+    "digest": "04c704303b11f75a15a3fe1383aea318cb245d06425970d7dc02f51074196dcb",
+    "lastmod": "2026-12-14"
   },
   "/aia-remont/kahjustatud-aed/": {
     "digest": "6c802047eda8ae9329cd7bb8d940e297f2657d53e55dc71cb6ea7241247f0195",
@@ -48,40 +48,40 @@
     "lastmod": "2026-11-17"
   },
   "/aiad/lippaed/": {
-    "digest": "36c206e304d7a308289e353ad9f706f722d4662b4d85a098a54a24180d6d45a3",
-    "lastmod": "2026-11-17"
+    "digest": "84ae632fa8c9a2ee0e01a3a75f00957744bf6565fa669bde040ae4ca637685bf",
+    "lastmod": "2026-12-14"
   },
   "/aiad/metallaed/": {
-    "digest": "47b59ffe65266c7641edd23ce0f86a5993650cfbd2c97e339a7819f9d77df84c",
-    "lastmod": "2026-11-17"
+    "digest": "f7f14528b6c83022ca5a669d673056f9fe3b41e48d81383f8ebd9426ad19d983",
+    "lastmod": "2026-12-14"
   },
   "/aiad/paneelaed/": {
-    "digest": "b3178455a50ad74a86e0829bb855a98795f16e213ed0d624f368cda399510341",
-    "lastmod": "2026-11-17"
+    "digest": "40296ae647616dc13b84e9865cfecb83920adf1358a911d3150343324d6ea7af",
+    "lastmod": "2026-12-14"
   },
   "/aiad/profiilplekk-aed/": {
-    "digest": "051f77f7db2f3b9692841dae1d2e8831a9bc20ddf92228202431e75475af1e71",
-    "lastmod": "2026-11-17"
+    "digest": "ae9f76096041fc0f18238ba0e1755bf87d28c778a375fd5a057f48cc86eaea3a",
+    "lastmod": "2026-12-14"
   },
   "/aiad/puitaed/": {
-    "digest": "73a8c67686044f9a4fa097787e944c3f548502104e1a2d5719cef128538d2cc0",
-    "lastmod": "2026-11-17"
+    "digest": "dfebac1e1a24e51a5f439f3e4fa681bb6e98e2c4ce61c9ab48d9addba6bba15f",
+    "lastmod": "2026-12-14"
   },
   "/aiad/vorkaed/": {
-    "digest": "8ad990dd45448bbb4b09a6f1a80f14e0fd97af226830058f1830c50a19a53c4f",
-    "lastmod": "2026-11-17"
+    "digest": "f51462740f971ae3679330749161554c8b242b85ee3e5a2e83a15f73627d5578",
+    "lastmod": "2026-12-14"
   },
   "/automaatvarava-ohutus/": {
     "digest": "5b8233b2bb4798685a15eba9a63021d0bc6118cd165eb9450af1a05f77f87233",
     "lastmod": "2026-11-17"
   },
   "/betoonitood/": {
-    "digest": "aa90a35644e424917f5d83ed6a3ac75c474384ac6f9bc5afd617fa9dc4b9be10",
-    "lastmod": "2026-11-17"
+    "digest": "518d1380a48ee0526960f1803f156344fadcffe75e7f4299a3c6748e8cc88a26",
+    "lastmod": "2026-12-14"
   },
   "/en/": {
-    "digest": "e34b3aa562903d95cc5a2cb41fbbeb61f620db662218a7e8b0a3dbcd1ab36aa8",
-    "lastmod": "2026-11-17"
+    "digest": "248f4b1d11556d1a58398d2ede96e64e2fbeb08f13df88816ba0d2baac53e22f",
+    "lastmod": "2026-12-14"
   },
   "/en/about/": {
     "digest": "03b129ae39238c5e038a97faa99fe89e78b422b98c4a759cfa894b29ad22b9ec",
@@ -100,8 +100,8 @@
     "lastmod": "2026-10-02"
   },
   "/en/concrete-works/": {
-    "digest": "5dbbd4460d0ae48a3b00bc26a2bad0b0fa15bff7c6fecaa62095bb95511e265a",
-    "lastmod": "2026-11-17"
+    "digest": "b4d127ce84c1d4d325d112fe13fd98e8f4adb64d53c6d1ca6c71d200948edf56",
+    "lastmod": "2026-12-14"
   },
   "/en/faq/": {
     "digest": "fe6859c5870b726f20abbdc8093852ae97f66749180d87a81dbaabda95e2c5e6",
@@ -128,8 +128,8 @@
     "lastmod": "2026-11-17"
   },
   "/en/fence-repair/": {
-    "digest": "02e9085aa0e0a04977cc7859047048f3590d473aa84a1bff930d0c7571fc9e14",
-    "lastmod": "2026-09-28"
+    "digest": "0cefd2dfce5f0cc29650cb7254fdcb775404f4b42020105d965c33bee9f69b1b",
+    "lastmod": "2026-12-14"
   },
   "/en/fence-repair/damaged-fence/": {
     "digest": "80ea77a3f3714d33a5f05c391b30652bdaf0d6bf776ac5c934e4484e39c2f85f",
@@ -148,32 +148,32 @@
     "lastmod": "2026-11-17"
   },
   "/en/fences/mesh/": {
-    "digest": "0bfdb3a86ab1893fb9e152822584a6db46ad2341ba57cf267b2d8e69bcc0e641",
-    "lastmod": "2026-10-02"
+    "digest": "40128ff56dbaf873438a186b4c106a959f171e8257d68f2fe32b928b4823f0c9",
+    "lastmod": "2026-12-14"
   },
   "/en/fences/metal-bar/": {
-    "digest": "580611b7c3fd801d165968ad599b6ff287688bbcb596d4aa84a80439c15d5cdb",
-    "lastmod": "2026-10-02"
+    "digest": "43bb2bb45fb4de4ce68fc4310537a76f5bd491152b3557864fc776910c0c782d",
+    "lastmod": "2026-12-14"
   },
   "/en/fences/profiled-sheet/": {
-    "digest": "8518a3e9883221689663199f5d3d5b8af1b2f059cc71812656adfed947ddcaf8",
-    "lastmod": "2026-11-17"
+    "digest": "d9491f49e75e1439e2e02c154e4751274d2d54f04d598b9f7f388e235d9e0e35",
+    "lastmod": "2026-12-14"
   },
   "/en/fences/roll-mesh/": {
-    "digest": "3100ebe3bfca6148d0ebb5cfd6971853a75f9165394725db94721ad13c6b6593",
-    "lastmod": "2026-10-02"
+    "digest": "3cee11b4a8f7b3f9ed6daa808ee37314fa0b3e8f28527a87d14e2825cdfa383e",
+    "lastmod": "2026-12-14"
   },
   "/en/fences/steel-picket/": {
-    "digest": "bc15b151f8da2b11f0c05a87c0decdf1a1ec23ca3bddbd6086078a63576cb1a6",
-    "lastmod": "2026-11-17"
+    "digest": "d5d78c065369893cdd152648c38877181c1f575fa490ebbbf4324c30c1ef13bd",
+    "lastmod": "2026-12-14"
   },
   "/en/fences/wooden/": {
-    "digest": "0836119d0bc1ab49c9a5c60426e577d3f7bfe60aa0945eddf7dbdabc1be346c1",
-    "lastmod": "2026-10-02"
+    "digest": "4cc6e02a03b560b6062640bd7636bde5a4be8d56366e20860fece19ff53a2cee",
+    "lastmod": "2026-12-14"
   },
   "/en/gates-automation/": {
-    "digest": "294b670d299438ef558a5889f1765c42f6638d06eca5011b2704dc7b8fc84ff7",
-    "lastmod": "2026-09-28"
+    "digest": "b217c83d12f9977fe9b2520578a327b49c5d60a11b89b8311cc99d2a663c5df2",
+    "lastmod": "2026-12-14"
   },
   "/en/guides/": {
     "digest": "0d0b48209df0acc4a1bb3cef274bc13fc42eb05e6d5f874033d5fd7852276fe1",
@@ -188,16 +188,16 @@
     "lastmod": "2026-09-27"
   },
   "/en/intercoms-video-intercoms/": {
-    "digest": "750e577b74395b56e29a449fb59f76b95ad146cbfb8d1d012d52105022db8bb2",
-    "lastmod": "2026-09-28"
+    "digest": "4052207c4703df5742065a4e5f595e7b974cabe0a515cccbe2b9b5a7989fd861",
+    "lastmod": "2026-12-14"
   },
   "/en/mesh-panels-or-chain-link/": {
     "digest": "b812bbe117caacc9d1a75117027d91320e69255c819eaa59088179d12de4a017",
     "lastmod": "2026-11-17"
   },
   "/en/prices/": {
-    "digest": "406d736f7d76f1f725f70b13fcdf52400b5bf81b6b39a8b0369cfaf767465fe1",
-    "lastmod": "2026-11-17"
+    "digest": "ac5efb21bc0f900554a2529044dcc4faa385c4686640757d81316d7610760b5c",
+    "lastmod": "2026-12-14"
   },
   "/en/privacy-fence/": {
     "digest": "9f7ff2211f8bed0fe793d78ca34477d2a540bb437eae726085795b6a07578af1",
@@ -216,8 +216,8 @@
     "lastmod": "2026-09-27"
   },
   "/hinnad/": {
-    "digest": "1b77dea400f39273fc62b71a4152a6c32689ca0b23b1e45d50d8f251d5264538",
-    "lastmod": "2026-11-17"
+    "digest": "10192c2b76e0e480473f8dce6bfbe3a3182d87e157099e4b263c098660cd8c34",
+    "lastmod": "2026-12-14"
   },
   "/kinnine-aed/": {
     "digest": "2d380adbfefe5bb404dd11dba3ea7c21e98106b47fd22ced900d9dc175dd03ba",
@@ -260,28 +260,28 @@
     "lastmod": "2026-09-27"
   },
   "/ru/": {
-    "digest": "54a018cbc96a809013361262d8cee22184dc0311abc95aaeff3f2a11b92fd522",
-    "lastmod": "2026-11-17"
+    "digest": "96e781849f5bbe0d5a91305ed9fa649acededc2313528432c1c19bc8ed2b4d16",
+    "lastmod": "2026-12-14"
   },
   "/ru/3d-zabor-ili-setka-rabitsa/": {
     "digest": "e128d507ee5a1a56b46ccfd6dddbb5286a3011717a65224d995c8c46f60d1f7c",
     "lastmod": "2026-11-17"
   },
   "/ru/betonnye-raboty/": {
-    "digest": "18ac6902a24c02b5a72606193dcc22d276187d547bd0ffbd6f4ecaf90fecd364",
-    "lastmod": "2026-11-17"
+    "digest": "9d0dbe0b480f7e998ac81a7158fcccd7824338bf57550a5e8abaa486a384cd18",
+    "lastmod": "2026-12-14"
   },
   "/ru/bezopasnost-avtomaticheskih-vorot/": {
     "digest": "c617b361ab0397b4fb5268c376b245d339e23a13a5d2596ef659407cfdaa99d2",
     "lastmod": "2026-11-17"
   },
   "/ru/ceny/": {
-    "digest": "dfa51b2e831ed37ac07db27931fcd3d4ade645860c0ccf7576acc4620862139f",
-    "lastmod": "2026-11-17"
+    "digest": "958546542e8f33054edd1fd80d677c2290e2302e5e0cf0c2d4cc3073da1b519b",
+    "lastmod": "2026-12-14"
   },
   "/ru/domofony-videodomofony/": {
-    "digest": "61817a42a47aa376033394c2c9ee5c491708088d89f6af74f8f15f8883daa7fb",
-    "lastmod": "2026-11-17"
+    "digest": "fd6e0d4c4cb4c8626c3c0a5ae0fb16e2b39355fbb1aacad881c3a0c0693f020a",
+    "lastmod": "2026-12-14"
   },
   "/ru/faq/": {
     "digest": "94d72af47eb3abb3e90fe485134093ff6456182f61de5251bb256cb4ef053875",
@@ -328,8 +328,8 @@
     "lastmod": "2026-11-17"
   },
   "/ru/remont-zaborov/": {
-    "digest": "8615560614265ac5aebe9fb58c7c52d67bd48397ee744ca0b813fbaef30cbef9",
-    "lastmod": "2026-11-17"
+    "digest": "39ca6258f43f0b9291a989aaf27c063d2b08faa46a5393071629f1274a8d0d0c",
+    "lastmod": "2026-12-14"
   },
   "/ru/remont-zaborov/pokosilsya-zabor/": {
     "digest": "f527457b7e72b109abc1b4af03e03463c08986297c9b44b91bf918f36dab3b71",
@@ -356,8 +356,8 @@
     "lastmod": "2026-11-17"
   },
   "/ru/vorota-avtomatika/": {
-    "digest": "00debd7c4de284d6a99012b4427fc181a28e7cd63bf6981a75a4f9194017cb9d",
-    "lastmod": "2026-11-17"
+    "digest": "9b18580b46235138c51cd57a2e5c5cae738e9e4343dab105de1d1cbb558bd878",
+    "lastmod": "2026-12-14"
   },
   "/ru/vysota-zabora-v-harjumaa/": {
     "digest": "f22d03c695820b431e918798c845ed5546b75171285a90d94ca5221807bd558d",
@@ -372,39 +372,39 @@
     "lastmod": "2026-11-17"
   },
   "/ru/zabory/2d-3d-setka/": {
-    "digest": "3e7d38652e6e74e191052b337fc8e45bb544ae52e8ecc53dc600deba741cff46",
-    "lastmod": "2026-11-17"
+    "digest": "69885eaacd705a62488661afce955be2ef7cd443be09355e7d8c292fb2ec565f",
+    "lastmod": "2026-12-14"
   },
   "/ru/zabory/derevyannye/": {
-    "digest": "fcabaa6f58c390d8031b918a0df1ad96552a93ec4be28c6c94484d788d233dce",
-    "lastmod": "2026-11-17"
+    "digest": "3d0a9b49a36c15579c6f1dc566719849f1fb8a1e5df4c96d80e116195f50b5d1",
+    "lastmod": "2026-12-14"
   },
   "/ru/zabory/metallicheskie-lameli/": {
-    "digest": "da913bca2f30c3a0b430b887322f301b4aa26a2859edfb097e31d17b8d5b5aef",
-    "lastmod": "2026-11-17"
+    "digest": "593cb53760a2a5f22cd325f24d9c1e00dce89d3d1f9617b303adcb65ddbf5703",
+    "lastmod": "2026-12-14"
   },
   "/ru/zabory/profnastil/": {
-    "digest": "b8966d8fd56ee8a0bb2feed6df2ceb024b57abe649b6f6089c99951856791788",
-    "lastmod": "2026-11-17"
+    "digest": "414a3b614e6a389be452db2544c073e386d345ce1a394ccd64f68dc3c668186c",
+    "lastmod": "2026-12-14"
   },
   "/ru/zabory/prutkovye/": {
-    "digest": "a93c0c4ac092ceccf5fca915575b2e13a10c3944e7a24e49941413b0dd3468b3",
-    "lastmod": "2026-11-17"
+    "digest": "4297e66032dab4c20febbb9b6ae7d2f05b959a5fe438372450b09085df10d23c",
+    "lastmod": "2026-12-14"
   },
   "/ru/zabory/setka-rabitsa/": {
-    "digest": "726664c7996785b310e634d5b2005c53b195b6e6f6a1232cb9fbab7c17c43253",
-    "lastmod": "2026-11-17"
+    "digest": "a59e30c6ac4ec14390f680243c5dac1dbaf775a6abdb23d50b51d50ce356d446",
+    "lastmod": "2026-12-14"
   },
   "/tingimused/": {
     "digest": "9774630c9692de2f74f464549b8a3fc03d989e231e2d1761f5513725a22c9c5c",
     "lastmod": "2026-09-27"
   },
   "/varavad/": {
-    "digest": "b4acf2726eed10eeba5b8a59bebedcfe3030cd730d5f888c4dbf29e2504507ee",
-    "lastmod": "2026-11-17"
+    "digest": "5ab54dac755c5c7896cfc1a4d4af519906d1411d9b6db67f69f8b616e561a770",
+    "lastmod": "2026-12-14"
   },
   "/varavad/domofonid/": {
-    "digest": "2827a7daa984deb3ed910476b5e95f750c797b7e8b8aa948746ccd6ee2019156",
-    "lastmod": "2026-11-17"
+    "digest": "c6f5a2b21c8682f136a7ac6e76b26c7f7a75a565af42014a615a16f650906656",
+    "lastmod": "2026-12-14"
   }
 }
