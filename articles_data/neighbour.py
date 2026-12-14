@@ -44,7 +44,7 @@ harku = https://www.harku.ee/ehitus-planeerimine-ja-taristu/ehitamine-ja-muud-se
   "Naabritega koostöö on kohustuslik, kui piirdeaed eraldab kahte kinnistut – see on ühiskasutuses rajatis."
 
 Prices: FACTS_prices.md only (roll mesh 25–45 €/jm, 3D panels 35–60 €/jm, worked example 40 m of 3D panels
-1 400–2 400 €; the "half each" figure 700–1 200 € is that range divided by two).
+1 200–2 400 €; the "half each" figure 700–1 200 € is that range divided by two).
 """
 
 NEW_SRC = {}
@@ -101,7 +101,7 @@ ARTICLE = {
                      "Seaduse järgi kannavad naabrid võrdselt piirimärkide paigaldamise kulud ja, kui ei ole kokku lepitud teisiti, ka piiri kindlakstegemise kulud. Piirirajatise korrashoiukulud jagatakse võrdselt siis, kui mõlemad seda kasutavad. Uue aia ehitushinna jagamine tuleb aga ise kokku leppida. Just see tekitab hiljem kõige rohkem tüli, kui midagi kirja ei pandud."]),
                  ("Kolm levinud viisi", [
                      "Kõige lihtsam on jagada arve pooleks. Kui üks naaber soovib kallimat aeda, on õiglane, et ta maksab vahe ise, näiteks kui üks soovib kinnist aeda, kuigi teisele piisaks <a href=\"/aiad/vorkaed/\">rullvõrkaiast</a>. Võib ka jagada piiri kaheks lõiguks, mille kumbki ehitab ja hooldab ise, kuid ühise tüübi ja kõrgusega.",
-                     "Hinnatasemest annab aimu meie <a href=\"/hinnad/\">hinnatabel</a>: rullvõrkaed maksab paigaldatuna 25–45 €/jm ja <a href=\"/aiad/paneelaed/\">3D paneelaed</a> 35–60 €/jm. Näiteks 40 m 3D paneelaeda maksab 1 400–2 400 €, pooleks jagades 700–1 200 € kummalegi. Täpse summa annab kirjalik pakkumine pärast tasuta mõõdistust."]),
+                     "Hinnatasemest annab aimu meie <a href=\"/hinnad/\">hinnatabel</a>: rullvõrkaed maksab paigaldatuna 25–45 €/jm ja <a href=\"/aiad/paneelaed/\">3D paneelaed</a> 30–60 €/jm. Näiteks 40 m 3D paneelaeda maksab 1 200–2 400 €, pooleks jagades 600–1 200 € kummalegi. Täpse summa annab kirjalik pakkumine pärast tasuta mõõdistust."]),
                  ("Pakkumine, mida on lihtne jagada", [
                      "Küsige pakkumist, kus aed, väravad, vana aia eemaldamine ja äravedu on eraldi ridadel. Siis on selge, kes mille eest maksab. Leppige ka kokku, kelle nimele tehakse leping ja arve."]),
              ],
@@ -217,7 +217,7 @@ ARTICLE = {
                      "По закону соседи поровну несут расходы на установку межевых знаков и, если не договорились иначе, на определение границы. Расходы на содержание пограничного сооружения делятся поровну, если им пользуются оба. Раздел стоимости строительства нового забора нужно согласовать самим, и именно он потом вызывает больше всего ссор, если ничего не записали."]),
                  ("Три обычных варианта", [
                      "Проще всего разделить счёт пополам. Если один сосед хочет забор дороже, справедливо, чтобы разницу оплатил он, например если один хочет глухой забор, а второму хватило бы <a href=\"/ru/zabory/setka-rabitsa/\">сетки-рабицы</a>. Можно и поделить границу на два отрезка, каждый строит и обслуживает свой, но с одинаковым типом и высотой забора.",
-                     "Уровень цен показывает наш <a href=\"/ru/ceny/\">прайс</a>: сетка-рабица с монтажом стоит 25–45 €/м, а <a href=\"/ru/zabory/2d-3d-setka/\">забор из 3D-панелей</a> стоит 35–60 €/м. Например, 40 м забора из 3D-панелей стоят 1 400–2 400 €, то есть 700–1 200 € на каждого при разделе пополам. Точную сумму даёт письменное предложение после бесплатного замера."]),
+                     "Уровень цен показывает наш <a href=\"/ru/ceny/\">прайс</a>: сетка-рабица с монтажом стоит 25–45 €/м, а <a href=\"/ru/zabory/2d-3d-setka/\">забор из 3D-панелей</a> стоит 30–60 €/м. Например, 40 м забора из 3D-панелей стоят 1 200–2 400 €, то есть 600–1 200 € на каждого при разделе пополам. Точную сумму даёт письменное предложение после бесплатного замера."]),
                  ("Предложение, которое легко поделить", [
                      "Попросите предложение, где забор, ворота, демонтаж старого забора и вывоз указаны отдельными строками, тогда ясно, кто за что платит. Договоритесь и о том, на чьё имя оформляются договор и счёт."]),
              ],
@@ -333,7 +333,7 @@ ARTICLE = {
                      "By law, neighbours share equally the cost of installing boundary markers and, unless agreed otherwise, of determining the boundary. The upkeep costs of a boundary structure are shared equally if both use it. How to split the price of a new fence is up to you, and it causes the most arguments later if nothing was written down."]),
                  ("Three common ways to split", [
                      "The simplest is half each. If one neighbour wants a pricier fence, it is fair that they pay the difference, for example for a solid fence where <a href=\"/en/fences/roll-mesh/\">roll mesh</a> would do for the other. Or split the boundary into two sections that each of you builds and maintains, with one agreed type and height.",
-                     "Our <a href=\"/en/prices/\">price guide</a> shows the level: installed roll mesh costs €25–45/m and <a href=\"/en/fences/mesh/\">3D mesh panels</a> €35–60/m. For example, 40 m of 3D panel fence costs €1,400–2,400, or €700–1,200 each if split in half. The written quote after the free site visit gives the exact amount."]),
+                     "Our <a href=\"/en/prices/\">price guide</a> shows the level: installed roll mesh costs €25–45/m and <a href=\"/en/fences/mesh/\">3D mesh panels</a> €30–60/m. For example, 40 m of 3D panel fence costs €1,200–2,400, or €600–1,200 each if split in half. The written quote after the free site visit gives the exact amount."]),
                  ("A quote that is easy to split", [
                      "Ask for a quote with the fence, gates, removal of the old fence and disposal on separate lines, so it is clear who pays for what. Also agree whose name goes on the contract and invoice."]),
              ],

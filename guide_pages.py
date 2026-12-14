@@ -47,7 +47,7 @@ def faq_html(items):
     ) + '</div>'
 
 
-def schemas(lang, path, title, desc, faq=None, crumb=None, article=None):
+def schemas(lang, path, title, desc, faq=None, crumb=None, article=None, schema_desc=None):
     """crumb = (parent_name, parent_path, short_name) puts the page under a hub.
     article = {"headline", "published", "modified"} adds Article markup."""
     trail = [{"@type": "ListItem", "position": 1, "name": {"et": "Avaleht", "ru": "Главная", "en": "Home"}[lang], "item": DOMAIN + HOME[lang]}]
@@ -61,7 +61,7 @@ def schemas(lang, path, title, desc, faq=None, crumb=None, article=None):
         trail.append({"@type": "ListItem", "position": 2, "name": name, "item": DOMAIN + path})
     blocks = [
         _ld({"@context": "https://schema.org", "@type": "WebPage", "name": re.sub(r"\s*[|\u2014\u2013-]\s*LuxAed\s*$", "", title),
-             "description": desc, "url": DOMAIN + path, "inLanguage": lang,
+             "description": schema_desc or desc, "url": DOMAIN + path, "inLanguage": lang,
              "isPartOf": {"@id": DOMAIN + "/#website"},
              "about": {"@id": DOMAIN + "/#business"}}),
         _ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": trail}),
@@ -83,9 +83,9 @@ def schemas(lang, path, title, desc, faq=None, crumb=None, article=None):
     return blocks
 
 
-def page(lang, path, title, desc, inner, faq=None, hero="luxaed-wide-wood", crumb=None, article=None):
+def page(lang, path, title, desc, inner, faq=None, hero="luxaed-wide-wood", crumb=None, article=None, schema_desc=None):
     H = head(lang, path, title, desc, og_img=f"/img/{hero}.jpg",
-             schema_blocks=schemas(lang, path, title, desc, faq, crumb, article),
+             schema_blocks=schemas(lang, path, title, desc, faq, crumb, article, schema_desc),
              og_type="article" if article else "website")
     call = {"et": "Helista", "ru": "Позвонить", "en": "Call"}[lang]
     close = {"et": "Sulge", "ru": "Закрыть", "en": "Close"}[lang]
@@ -109,13 +109,13 @@ def hero(lang, kicker, h1, lead, image="luxaed-wide-wood", cta_href=None):
 
 PRICE_ROWS = {
     "et": [
-        ("Rullvõrkaed", "25–45 €/jm", "Materjal, postid ja tavapaigaldus; sobib pikale piirile."),
-        ("3D-paneelaed", "35–60 €/jm", "Keevispaneelid, postid, kinnitused ja tavapaigaldus."),
-        ("2D-paneelaed", "50–85 €/jm", "Jäigem ja raskem keevispaneel; hind sõltub traadist ja kõrgusest."),
-        ("Puitaed", "90–160 €/jm", "Puit, teraskarkass, postid ja paigaldus; viimistlus mõjutab hinda."),
-        ("Metall-lippaed", "85–155 €/jm", "Ühepoolne või tihedam lahendus, valitud profiil ja RAL-toon."),
-        ("Profiilplekk-aed", "70–135 €/jm", "Kinnine plekk, metallkarkass ja tuulekoormusele sobivad postid."),
-        ("Keevitatud varbaed", "140–280 €/jm", "Mõõdu järgi valmistatud terassektsioonid ja pinnakaitse."),
+        ("Rullvõrkaed", "alates 25 €/jm", "Materjal, postid ja tavapaigaldus; sobib pikale piirile."),
+        ("3D-paneelaed", "alates 30 €/jm", "Keevispaneelid, postid, kinnitused ja tavapaigaldus."),
+        ("2D-paneelaed", "alates 50 €/jm", "Jäigem ja raskem keevispaneel; hind sõltub traadist ja kõrgusest."),
+        ("Puitaed", "alates 65 €/jm", "Puit, teraskarkass, postid ja paigaldus; viimistlus mõjutab hinda."),
+        ("Metall-lippaed", "alates 85 €/jm", "Ühepoolne või tihedam lahendus, valitud profiil ja RAL-toon."),
+        ("Profiilplekk-aed", "alates 70 €/jm", "Kinnine plekk, metallkarkass ja tuulekoormusele sobivad postid."),
+        ("Keevitatud varbaed", "alates 140 €/jm", "Mõõdu järgi valmistatud terassektsioonid ja pinnakaitse."),
         ("Jalgvärav", "550–950 €", "Raam, lukk, postid ja tavapaigaldus; täide sobitatakse aiaga."),
         ("Tiibvärav", "1 400–2 300 €", "Kahetiivaline komplekt tavalaiusega avale; automaatika võib lisanduda."),
         ("Liugvärav automaatikaga", "2 100–3 000 €", "Raam, vundament, ajam ja ohutusseadmed tavalahenduses."),
@@ -124,13 +124,13 @@ PRICE_ROWS = {
         ("Remont ja diagnostika", "al 90 €", "Väljasõit ja esmane diagnostika; detailid ning töömaht lisanduvad."),
     ],
     "ru": [
-        ("Рулонная сетка / рабица", "25–45 €/м", "Материал, столбы и стандартный монтаж; выгодно для длинной границы."),
-        ("3D-панель", "35–60 €/м", "Сварные панели, столбы, крепления и стандартный монтаж."),
-        ("2D-панель", "50–85 €/м", "Более жёсткая и тяжёлая панель; цена зависит от проволоки и высоты."),
-        ("Деревянный забор", "90–160 €/м", "Дерево, стальной каркас, столбы и монтаж; отделка влияет на цену."),
-        ("Металлический штакетник", "85–155 €/м", "Одностороннее или более закрытое заполнение, профиль и цвет RAL."),
-        ("Забор из профнастила", "70–135 €/м", "Сплошной лист, металлокаркас и столбы с учётом ветровой нагрузки."),
-        ("Сварной прутковый забор", "140–280 €/м", "Стальные секции по размеру, защитное покрытие и монтаж."),
+        ("Рулонная сетка / рабица", "от 25 €/м", "Материал, столбы и стандартный монтаж; выгодно для длинной границы."),
+        ("3D-панель", "от 30 €/м", "Сварные панели, столбы, крепления и стандартный монтаж."),
+        ("2D-панель", "от 50 €/м", "Более жёсткая и тяжёлая панель; цена зависит от проволоки и высоты."),
+        ("Деревянный забор", "от 65 €/м", "Дерево, стальной каркас, столбы и монтаж; отделка влияет на цену."),
+        ("Металлический штакетник", "от 85 €/м", "Одностороннее или более закрытое заполнение, профиль и цвет RAL."),
+        ("Забор из профнастила", "от 70 €/м", "Сплошной лист, металлокаркас и столбы с учётом ветровой нагрузки."),
+        ("Сварной прутковый забор", "от 140 €/м", "Стальные секции по размеру, защитное покрытие и монтаж."),
         ("Калитка", "550–950 €", "Рама, замок, столбы и стандартный монтаж; заполнение в стиле забора."),
         ("Распашные ворота", "1 400–2 300 €", "Комплект на стандартный проём; автоматика может считаться отдельно."),
         ("Откатные ворота с автоматикой", "2 100–3 000 €", "Рама, фундамент, привод и устройства безопасности."),
@@ -139,13 +139,13 @@ PRICE_ROWS = {
         ("Ремонт и диагностика", "от 90 €", "Выезд и первичная диагностика; детали и объём ремонта отдельно."),
     ],
     "en": [
-        ("Roll mesh / chain-link", "€25–45/m", "Material, posts and standard installation; efficient for long boundaries."),
-        ("3D welded panel", "€35–60/m", "Panels, posts, fixings and standard installation."),
-        ("2D welded panel", "€50–85/m", "A heavier, more rigid panel; wire and height affect the price."),
-        ("Wooden fence", "€90–160/m", "Timber, steel frame, posts and installation; finish affects the price."),
-        ("Steel picket fence", "€85–155/m", "Single- or denser double-sided layout, profile and RAL colour."),
-        ("Profiled-sheet fence", "€70–135/m", "Solid sheet, steel frame and posts sized for wind exposure."),
-        ("Welded metal-bar fence", "€140–280/m", "Made-to-measure steel sections, protective finish and installation."),
+        ("Roll mesh / chain-link", "from €25/m", "Material, posts and standard installation; efficient for long boundaries."),
+        ("3D welded panel", "from €30/m", "Panels, posts, fixings and standard installation."),
+        ("2D welded panel", "from €50/m", "A heavier, more rigid panel; wire and height affect the price."),
+        ("Wooden fence", "from €65/m", "Timber, steel frame, posts and installation; finish affects the price."),
+        ("Steel picket fence", "from €85/m", "Single- or denser double-sided layout, profile and RAL colour."),
+        ("Profiled-sheet fence", "from €70/m", "Solid sheet, steel frame and posts sized for wind exposure."),
+        ("Welded metal-bar fence", "from €140/m", "Made-to-measure steel sections, protective finish and installation."),
         ("Pedestrian gate", "€550–950", "Frame, lock, posts and standard installation; infill matched to the fence."),
         ("Swing gate", "€1,400–2,300", "A standard two-leaf set; automation may be priced separately."),
         ("Automated sliding gate", "€2,100–3,000", "Frame, foundation, drive and standard safety devices."),
@@ -158,14 +158,16 @@ PRICE_ROWS = {
 
 PRICE_COPY = {
     "et": {
-        "title": "Aia ja värava paigalduse hinnad | LuxAed", "kicker": "Hinnad 2026",
-        "h1": "Aia ja värava <em>paigalduse hinnad</em>",
-        "lead": "Rullvõrkaed koos tavapaigaldusega alates 25 €/jm, jalgvärav 550–950 €. Võrrelge aiatüüpide hindu ja vaadake 50 meetri aia näidisarvutust.",
-        "direct": "Lühidalt", "direct_h": "Rullvõrk- ja 3D-paneelaed maksavad koos paigaldusega tavaliselt 25–60 €/jm, jäigem 2D-paneelaed 50–85 €/jm. Kinnine puitaed, metall-lippaed või profiilplekk-aed maksab enamasti 70–160 €/jm.",
-        "note": "Tabelis on materjali ja tavapaigalduse ligikaudne hind. Kirjalikus pakkumises näitame eraldi käibemaksu, transpordi, vana aia eemaldamise, keerulise pinnase lisatööd, väravad ja elektritööd.",
+        "desc": "Aia hinnad Tallinnas ja Harjumaal koos paigaldusega: rullvõrkaed alates 25 €/jm, 3D-paneelaed 30 €/jm, puitaed 65 €/jm, jalgvärav 550–950 €.",
+        "schema_desc": "Rullvõrkaed koos tavapaigaldusega alates 25 €/jm, jalgvärav 550–950 €. Võrrelge aiatüüpide hindu ja vaadake 50 meetri aia näidisarvutust.",
+        "title": "Aia ja Värava Hinnad Tallinnas: Alates 25 €/jm | LuxAed", "kicker": "Hinnad 2026",
+        "h1": "Aia ja värava <em>paigalduse hinnad Tallinnas</em>",
+        "lead": "Tallinnas ja Harjumaal maksab rullvõrkaed koos tavapaigaldusega alates 25 € jooksva meetri (jm) kohta, 3D-paneelaed alates 30 €/jm, puitaed alates 65 €/jm ja profiilplekk-aed alates 70 €/jm; jalgvärav 550–950 €. Võrrelge aiatüüpide hindu ja vaadake 50 meetri aia näidisarvutust.",
+        "direct": "Lühidalt", "direct_h": "Rullvõrk- ja 3D-paneelaed maksavad koos paigaldusega tavaliselt 25–60 €/jm, jäigem 2D-paneelaed 50–85 €/jm. Kinnine puitaed, metall-lippaed või profiilplekk-aed maksab enamasti 65–160 €/jm.",
+        "note": "Aedade alates-hinnad on arvutatud 1,2 m kõrgusele aiale koos materjali ja tavapaigaldusega. Kõrgem aed, keeruline pinnas, väravad ja lisatööd muudavad hinda. Kirjalikus pakkumises näitame eraldi käibemaksu, transpordi, vana aia eemaldamise, keerulise pinnase lisatööd, väravad ja elektritööd.",
         "table_h": "Ligikaudsed hinnad", "service": "Lahendus", "range": "Hind", "includes": "Mida arvestada",
         "example_h": "Näidisarvutus: 50 m eramukrundi piir", "example": [
-            ("3D-paneelaed 50 m", "1 750–3 000 €"), ("Puitaed 50 m", "4 500–8 000 €"),
+            ("3D-paneelaed 50 m", "1 500–3 000 €"), ("Puitaed 50 m", "3 250–8 000 €"),
             ("Profiilplekk-aed 50 m", "3 500–6 750 €"), ("+ jalgvärav", "550–950 €"),
         ],
         "why_h": "Mis muudab hinna kallimaks või odavamaks?", "why": [
@@ -176,14 +178,16 @@ PRICE_COPY = {
         ],
     },
     "ru": {
-        "title": "Цены на заборы и ворота с установкой | LuxAed", "kicker": "Примерные цены 2026",
-        "h1": "Цены на заборы и ворота <em>с установкой</em>",
-        "lead": "Забор из рулонной сетки со стандартным монтажом — от 25 €/м, калитка — 550–950 €. Сравните цены по материалам и посмотрите расчёт для 50 метров забора.",
-        "direct": "Если коротко", "direct_h": "Забор из рулонной сетки или 3D-панелей с материалом и монтажом обычно стоит 25–60 €/м, а из более жёстких 2D-панелей обойдётся в 50–85 €/м. Глухой забор из дерева, металлического штакетника или профнастила обычно стоит 70–160 €/м.",
-        "note": "В таблице указана примерная стоимость материала и обычного монтажа. В письменном предложении отдельно укажем НДС, доставку, демонтаж, работу со сложным грунтом, ворота и электрику.",
+        "desc": "Цены на заборы в Таллинне и Харьюмаа с установкой: сетка-рабица от 25 €/м, 3D-панели от 30 €/м, дерево от 65 €/м, калитка 550–950 €. Расчёт для 50 м.",
+        "schema_desc": "Забор из рулонной сетки со стандартным монтажом — от 25 €/м, калитка — 550–950 €. Сравните цены по материалам и посмотрите расчёт для 50 метров забора.",
+        "title": "Цены на Заборы и Ворота в Таллинне с Установкой | LuxAed", "kicker": "Примерные цены 2026",
+        "h1": "Цены на заборы и ворота <em>с установкой в Таллинне</em>",
+        "lead": "В Таллинне и Харьюмаа забор из рулонной сетки со стандартным монтажом стоит от 25 € за погонный метр, из 3D-панелей от 30 €/м, деревянный от 65 €/м, из профнастила от 70 €/м; калитка 550–950 € за штуку. Сравните цены по материалам и посмотрите расчёт для 50 метров забора.",
+        "direct": "Если коротко", "direct_h": "Забор из рулонной сетки или 3D-панелей с материалом и монтажом обычно стоит 25–60 €/м, а из более жёстких 2D-панелей обойдётся в 50–85 €/м. Глухой забор из дерева, металлического штакетника или профнастила обычно стоит 65–160 €/м.",
+        "note": "Цены «от» на заборы рассчитаны для забора высотой 1,2 м с материалом и стандартным монтажом. Более высокий забор, сложный грунт, ворота и дополнительные работы меняют цену. В таблице указана примерная стоимость материала и обычного монтажа. В письменном предложении отдельно укажем НДС, доставку, демонтаж, работу со сложным грунтом, ворота и электрику.",
         "table_h": "Примерные цены", "service": "Решение", "range": "Цена", "includes": "Что входит и влияет на цену",
         "example_h": "Пример бюджета: 50 м вокруг частного участка", "example": [
-            ("3D-панель, 50 м", "1 750–3 000 €"), ("Деревянный, 50 м", "4 500–8 000 €"),
+            ("3D-панель, 50 м", "1 500–3 000 €"), ("Деревянный, 50 м", "3 250–8 000 €"),
             ("Профнастил, 50 м", "3 500–6 750 €"), ("+ калитка", "550–950 €"),
         ],
         "why_h": "Что делает проект дороже или дешевле?", "why": [
@@ -194,14 +198,16 @@ PRICE_COPY = {
         ],
     },
     "en": {
-        "title": "Fence and gate installation prices | LuxAed", "kicker": "2026 prices",
-        "h1": "Fence and gate <em>installation prices</em>",
-        "lead": "Roll-mesh fencing starts at €25 per metre with standard installation. A pedestrian gate costs €550–950. Compare materials and see a worked example for 50 metres.",
-        "direct": "In short", "direct_h": "Roll mesh and 3D panel fences usually cost €25–60/m installed, and stiffer 2D panels €50–85/m. Solid timber, steel-picket and profiled-sheet fences are more often in the €70–160/m range.",
-        "note": "The table shows an approximate cost for materials and standard installation. The written quote lists VAT, transport, removal, difficult ground, gates and electrical work separately.",
+        "desc": "Fence prices in Tallinn and Harju County, installed: roll mesh from €25 per metre, 3D panels from €30, timber from €65 per metre, pedestrian gate €550–950.",
+        "schema_desc": "Roll-mesh fencing starts at €25 per metre with standard installation. A pedestrian gate costs €550–950. Compare materials and see a worked example for 50 metres.",
+        "title": "Fence and Gate Prices in Tallinn, Installed | LuxAed", "kicker": "2026 prices",
+        "h1": "Fence and gate <em>installation prices in Tallinn</em>",
+        "lead": "In Tallinn and Harju County, roll-mesh fencing starts at €25 per linear metre with standard installation. A pedestrian gate costs €550–950 each. Compare materials and see a worked example for 50 metres.",
+        "direct": "In short", "direct_h": "Roll mesh and 3D panel fences usually cost €25–60/m installed, and stiffer 2D panels €50–85/m. Solid timber, steel-picket and profiled-sheet fences are more often in the €65–160/m range.",
+        "note": "Fence from-prices are for a 1.2 m high fence with materials and standard installation. A taller fence, difficult ground, gates and extra work change the price. The table shows an approximate cost for materials and standard installation. The written quote lists VAT, transport, removal, difficult ground, gates and electrical work separately.",
         "table_h": "Typical prices", "service": "Solution", "range": "Price", "includes": "What is included and what affects the price",
         "example_h": "Example budget: a 50 m residential boundary", "example": [
-            ("3D panel fence, 50 m", "€1,750–3,000"), ("Wooden fence, 50 m", "€4,500–8,000"),
+            ("3D panel fence, 50 m", "€1,500–3,000"), ("Wooden fence, 50 m", "€3,250–8,000"),
             ("Profiled-sheet fence, 50 m", "€3,500–6,750"), ("+ pedestrian gate", "€550–950"),
         ],
         "why_h": "What makes the price higher or lower?", "why": [
@@ -215,9 +221,9 @@ PRICE_COPY = {
 
 
 PRICE_FAQ = {
-    "et": [("Kas mõõdistus on tasuta?", "Jah. Tallinnas ja Harjumaal teeme pakkumise jaoks mõõdistuse tasuta."), ("Kas hind sisaldab materjali ja paigaldust?", "Jah, tabelis on materjali ja tavapaigalduse ligikaudne hind. Transport, vana aia eemaldus, keeruline pinnas, väravad, elektritööd ja käibemaks on kirjalikus pakkumises eraldi real."), ("Kas vana aia eemaldus kuulub hinda?", "Vana aia lammutus ja äravedu arvestatakse eraldi, sest betoonpostide, vundamendi ja jäätmete maht on igal objektil erinev."), ("Millal saan lõpliku hinna?", "Pärast mõõdistust ja lahenduse valikut saadame pakkumise. Näete lõplikku hinda enne tööde alustamist."), ("Kui palju maksab 50 m aed?", "Meie hinnatabeli järgi maksab 50 m 3D paneelaeda 1 750–3 000 €, profiilplekk-aeda 3 500–6 750 € ja puitaeda 4 500–8 000 €. Jalgvärav lisab 550–950 €.")],
-    "ru": [("Замер бесплатный?", "Да. В Таллинне и Харьюмаа выезжаем на замер бесплатно."), ("В цену входят материал и монтаж?", "Да, в таблице указана примерная стоимость материала и стандартного монтажа. Доставка, демонтаж старого забора, сложный грунт, ворота, электрика и НДС идут в письменном предложении отдельными строками."), ("Демонтаж старого забора входит?", "Демонтаж и вывоз считаем отдельно. Стоимость зависит от бетонных столбов, фундамента и количества отходов."), ("Когда будет окончательная цена?", "После замера и выбора конструкции отправим предложение. Окончательная цена будет известна до начала работ."), ("Сколько стоит забор длиной 50 м?", "По нашему прайсу 50 м забора из 3D-панелей стоят 1 750–3 000 €, из профнастила 3 500–6 750 €, деревянного 4 500–8 000 €. Калитка добавляет 550–950 €.")],
-    "en": [("Is the site measurement free?", "Yes. Site measurement is free in Tallinn and Harju County."), ("Does the price include materials and installation?", "Yes, the table shows an approximate cost for materials and standard installation. Transport, old-fence removal, difficult ground, gates, electrical work and VAT are listed separately in the written quote."), ("Is old-fence removal included?", "Removal and disposal are priced separately. The cost depends on concrete posts, foundations and the amount of waste."), ("When do I receive the final price?", "We send the quote after the measurement, once you have chosen a solution. You will know the final price before work begins."), ("How much does a 50 m fence cost?", "In our price guide, 50 m of 3D mesh panel fence costs €1,750–3,000, profiled sheet €3,500–6,750 and timber €4,500–8,000. A pedestrian gate adds €550–950.")],
+    "et": [("Kas mõõdistus on tasuta?", "Jah. Tallinnas ja Harjumaal teeme pakkumise jaoks mõõdistuse tasuta."), ("Kas hind sisaldab materjali ja paigaldust?", "Jah, tabelis on materjali ja tavapaigalduse ligikaudne hind. Transport, vana aia eemaldus, keeruline pinnas, väravad, elektritööd ja käibemaks on kirjalikus pakkumises eraldi real."), ("Miks on aia hind „alates“?", "Alates-hind kehtib 1,2 m kõrgusele aiale koos materjali ja tavapaigaldusega. Kõrgem aed, keeruline pinnas, nurgad, väravad ja vana aia eemaldus tõstavad hinda. Täpse summa anname kirjalikus pakkumises pärast tasuta mõõdistust."), ("Kas vana aia eemaldus kuulub hinda?", "Vana aia lammutus ja äravedu arvestatakse eraldi, sest betoonpostide, vundamendi ja jäätmete maht on igal objektil erinev."), ("Millal saan lõpliku hinna?", "Pärast mõõdistust ja lahenduse valikut saadame pakkumise. Näete lõplikku hinda enne tööde alustamist."), ("Kui palju maksab 50 m aed?", "Meie hinnatabeli järgi maksab 50 m 3D paneelaeda 1 500–3 000 €, profiilplekk-aeda 3 500–6 750 € ja puitaeda 3 250–8 000 €. Jalgvärav lisab 550–950 €.")],
+    "ru": [("Замер бесплатный?", "Да. В Таллинне и Харьюмаа выезжаем на замер бесплатно."), ("В цену входят материал и монтаж?", "Да, в таблице указана примерная стоимость материала и стандартного монтажа. Доставка, демонтаж старого забора, сложный грунт, ворота, электрика и НДС идут в письменном предложении отдельными строками."), ("Почему цена забора указана «от»?", "Цена «от» действует для забора высотой 1,2 м с материалом и стандартным монтажом. Более высокий забор, сложный грунт, углы, ворота и демонтаж старого забора повышают цену. Точную сумму называем в письменном предложении после бесплатного замера."), ("Демонтаж старого забора входит?", "Демонтаж и вывоз считаем отдельно. Стоимость зависит от бетонных столбов, фундамента и количества отходов."), ("Когда будет окончательная цена?", "После замера и выбора конструкции отправим предложение. Окончательная цена будет известна до начала работ."), ("Сколько стоит забор длиной 50 м?", "По нашему прайсу 50 м забора из 3D-панелей стоят 1 500–3 000 €, из профнастила 3 500–6 750 €, деревянного 3 250–8 000 €. Калитка добавляет 550–950 €.")],
+    "en": [("Is the site measurement free?", "Yes. Site measurement is free in Tallinn and Harju County."), ("Does the price include materials and installation?", "Yes, the table shows an approximate cost for materials and standard installation. Transport, old-fence removal, difficult ground, gates, electrical work and VAT are listed separately in the written quote."), ("Why are fence prices shown as 'from'?", "The from-price is for a 1.2 m high fence with materials and standard installation. A taller fence, difficult ground, corners, gates and old-fence removal raise the price. We give the exact amount in a written quote after a free site measurement."), ("Is old-fence removal included?", "Removal and disposal are priced separately. The cost depends on concrete posts, foundations and the amount of waste."), ("When do I receive the final price?", "We send the quote after the measurement, once you have chosen a solution. You will know the final price before work begins."), ("How much does a 50 m fence cost?", "In our price guide, 50 m of 3D mesh panel fence costs €1,500–3,000, profiled sheet €3,500–6,750 and timber €3,250–8,000. A pedestrian gate adds €550–950.")],
 }
 
 
@@ -226,20 +232,20 @@ PRICE_FAQ = {
 PRICE_EXAMPLES = {
     "et": ("Näidised", "Näidisarvutused tervikprojektidele", "Kokku",
            "Arvutatud meie hinnatabeli vahemikest. Täpse summa annab kirjalik pakkumine pärast mõõdistust.", [
-        ("3D-paneelaed ja automaatväravad", [("40 m 3D-paneelaeda", "1 400–2 400 €"), ("Liugvärav automaatikaga", "2 100–3 000 €"), ("Jalgvärav", "550–950 €")], "4 050–6 350 €"),
-        ("Puitaed ja tiibväravad", [("30 m puitaeda", "2 700–4 800 €"), ("Tiibvärav", "1 400–2 300 €"), ("Jalgvärav", "550–950 €")], "4 650–8 050 €"),
+        ("3D-paneelaed ja automaatväravad", [("40 m 3D-paneelaeda", "1 200–2 400 €"), ("Liugvärav automaatikaga", "2 100–3 000 €"), ("Jalgvärav", "550–950 €")], "3 850–6 350 €"),
+        ("Puitaed ja tiibväravad", [("30 m puitaeda", "1 950–4 800 €"), ("Tiibvärav", "1 400–2 300 €"), ("Jalgvärav", "550–950 €")], "3 900–8 050 €"),
         ("Automaatika ja videodomofon olemasolevale väravale", [("Automaatika olemasolevale väravale", "500–1 250 €"), ("Videodomofon ja jalgvärava elektrilukk", "650–1 600 €")], "1 150–2 850 €"),
     ]),
     "ru": ("Примеры", "Примеры расчёта для целого проекта", "Итого",
            "Посчитано по диапазонам из нашего прайса. Точную сумму даёт письменное предложение после замера.", [
-        ("3D-забор и автоматические ворота", [("40 м забора из 3D-панелей", "1 400–2 400 €"), ("Откатные ворота с автоматикой", "2 100–3 000 €"), ("Калитка", "550–950 €")], "4 050–6 350 €"),
-        ("Деревянный забор и распашные ворота", [("30 м деревянного забора", "2 700–4 800 €"), ("Распашные ворота", "1 400–2 300 €"), ("Калитка", "550–950 €")], "4 650–8 050 €"),
+        ("3D-забор и автоматические ворота", [("40 м забора из 3D-панелей", "1 200–2 400 €"), ("Откатные ворота с автоматикой", "2 100–3 000 €"), ("Калитка", "550–950 €")], "3 850–6 350 €"),
+        ("Деревянный забор и распашные ворота", [("30 м деревянного забора", "1 950–4 800 €"), ("Распашные ворота", "1 400–2 300 €"), ("Калитка", "550–950 €")], "3 900–8 050 €"),
         ("Автоматика и видеодомофон для существующих ворот", [("Автоматика на существующие ворота", "500–1 250 €"), ("Видеодомофон и электрозамок калитки", "650–1 600 €")], "1 150–2 850 €"),
     ]),
     "en": ("Examples", "Worked examples for a whole project", "Total",
            "Calculated from the ranges in our price guide. The written quote after the site visit gives the exact amount.", [
-        ("3D panel fence and automated gates", [("40 m of 3D panel fence", "€1,400–2,400"), ("Automated sliding gate", "€2,100–3,000"), ("Pedestrian gate", "€550–950")], "€4,050–6,350"),
-        ("Timber fence and swing gates", [("30 m of timber fence", "€2,700–4,800"), ("Swing gate", "€1,400–2,300"), ("Pedestrian gate", "€550–950")], "€4,650–8,050"),
+        ("3D panel fence and automated gates", [("40 m of 3D panel fence", "€1,200–2,400"), ("Automated sliding gate", "€2,100–3,000"), ("Pedestrian gate", "€550–950")], "€3,850–6,350"),
+        ("Timber fence and swing gates", [("30 m of timber fence", "€1,950–4,800"), ("Swing gate", "€1,400–2,300"), ("Pedestrian gate", "€550–950")], "€3,900–8,050"),
         ("Automation and video intercom for an existing gate", [("Automation for an existing gate", "€500–1,250"), ("Video intercom and pedestrian-gate lock", "€650–1,600")], "€1,150–2,850"),
     ]),
 }
@@ -299,7 +305,7 @@ def price_page(lang):
 {price_examples(lang)}
 <section class="section section--alt"><div class="wrap"><span class="tag">{ {'et':'KKK','ru':'Вопросы','en':'FAQ'}[lang] }</span><h2 class="big">{ {'et':'Korduma kippuvad küsimused','ru':'Частые вопросы','en':'Frequently asked questions'}[lang] }</h2>{faq_html(PRICE_FAQ[lang])}</div></section>
 <section class="cta-final"><div class="wrap"><h2>{ {'et':'Arvutame teie aia täpse hinna','ru':'Рассчитаем точную цену для вашего участка','en':'Let us price your actual site'}[lang] }</h2><p>{ {'et':'Saatke päring. Mõõdame tasuta ja esitame kirjaliku pakkumise.','ru':'Оставьте заявку. Бесплатно измерим и подготовим письменное предложение.','en':'Send an enquiry. We measure free of charge and provide a written quote.'}[lang] }</p><div class="hero-btns"><a class="btn btn-accent" href="{HOME[lang]}#form">{ {'et':'Küsi pakkumist','ru':'Получить расчёт','en':'Get a quote'}[lang] } →</a></div></div></section>'''
-    page(lang, PATHS["prices"][lang], c["title"], c["lead"], inner, PRICE_FAQ[lang])
+    page(lang, PATHS["prices"][lang], c["title"], c.get("desc", c["lead"]), inner, PRICE_FAQ[lang], schema_desc=c.get("schema_desc"))
 
 
 CHOOSE = {

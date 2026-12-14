@@ -99,8 +99,8 @@ ARTICLE_CONTENT["panel_vs_mesh"] = {
         "blocks": [
             {"type": "table", "tag": "Võrdlus", "h": "Rullvõrkaed ja 3D paneelaed kõrvuti",
              "headers": ("", "Rullvõrkaed", "3D paneelaed"),
-             "rows": [("Hind koos paigaldusega", "25–45 €/jm", "35–60 €/jm"),
-                      ("50 m aed", "1 250–2 250 €", "1 750–3 000 €"),
+             "rows": [("Hind koos paigaldusega", "25–45 €/jm", "30–60 €/jm"),
+                      ("50 m aed", "1 250–2 250 €", "1 500–3 000 €"),
                       ("Jäikus", "Painduv, sirge püsib õige pingutusega", "Jäik sektsioon hoiab kuju"),
                       ("Kaldega krunt", "Järgib laugjat kallet", "Paigaldatakse kalde järgi või astmetena"),
                       ("Välimus", "Lihtne ja maalähedane", "Korrastatud ja kaasaegne"),
@@ -141,8 +141,8 @@ ARTICLE_CONTENT["panel_vs_mesh"] = {
         "blocks": [
             {"type": "table", "tag": "Сравнение", "h": "Рулонная сетка и 3D-панели рядом",
              "headers": ("", "Рулонная сетка", "3D-панели"),
-             "rows": [("Цена с установкой", "25–45 €/м", "35–60 €/м"),
-                      ("Забор 50 м", "1 250–2 250 €", "1 750–3 000 €"),
+             "rows": [("Цена с установкой", "25–45 €/м", "30–60 €/м"),
+                      ("Забор 50 м", "1 250–2 250 €", "1 500–3 000 €"),
                       ("Жёсткость", "Гибкая, ровная при правильном натяжении", "Жёсткая секция держит форму"),
                       ("Склон", "Повторяет плавный склон", "Ставится по уклону или ступенями"),
                       ("Внешний вид", "Простой, дачный", "Аккуратный и современный"),
@@ -183,8 +183,8 @@ ARTICLE_CONTENT["panel_vs_mesh"] = {
         "blocks": [
             {"type": "table", "tag": "Comparison", "h": "Roll mesh and 3D panels side by side",
              "headers": ("", "Roll mesh", "3D mesh panels"),
-             "rows": [("Price installed", "€25–45/m", "€35–60/m"),
-                      ("50 m fence", "€1,250–2,250", "€1,750–3,000"),
+             "rows": [("Price installed", "€25–45/m", "€30–60/m"),
+                      ("50 m fence", "€1,250–2,250", "€1,500–3,000"),
                       ("Stiffness", "Flexible, stays straight when tensioned", "Rigid section keeps its shape"),
                       ("Sloping plot", "Follows a gentle slope", "Follows the slope or is stepped"),
                       ("Look", "Simple and rustic", "Tidy and modern"),
@@ -231,7 +231,7 @@ ARTICLE_CONTENT["privacy_fence"] = {
         "blocks": [
             {"type": "table", "tag": "Võrdlus", "h": "Kolm kinnist aeda kõrvuti",
              "headers": ("", "Profiilplekk", "Puit", "Metall-lipp"),
-             "rows": [("Hind koos paigaldusega", "70–135 €/jm", "90–160 €/jm", "85–155 €/jm"),
+             "rows": [("Hind koos paigaldusega", "70–135 €/jm", "65–160 €/jm", "85–155 €/jm"),
                       ("Privaatsus", "Väga kõrge", "Kõrge", "Keskmisest kõrgeni, sõltub vahest"),
                       ("Tuul", "Suur tuulekoormus", "Tihe laudis saab suure koormuse", "Väiksem, kui lippide vahel on vahe"),
                       ("Hooldus", "Vähene", "Kaitsekihi uuendamine aeg-ajalt", "Vähene"),
@@ -271,7 +271,7 @@ ARTICLE_CONTENT["privacy_fence"] = {
         "blocks": [
             {"type": "table", "tag": "Сравнение", "h": "Три глухих забора рядом",
              "headers": ("", "Профнастил", "Дерево", "Штакетник"),
-             "rows": [("Цена с установкой", "70–135 €/м", "90–160 €/м", "85–155 €/м"),
+             "rows": [("Цена с установкой", "70–135 €/м", "65–160 €/м", "85–155 €/м"),
                       ("Приватность", "Очень высокая", "Высокая", "От средней до высокой, зависит от зазора"),
                       ("Ветер", "Большая нагрузка", "Плотная доска нагружается сильно", "Меньше, если есть зазоры"),
                       ("Уход", "Минимальный", "Периодически обновлять покрытие", "Минимальный"),
@@ -311,7 +311,7 @@ ARTICLE_CONTENT["privacy_fence"] = {
         "blocks": [
             {"type": "table", "tag": "Comparison", "h": "Three privacy fences side by side",
              "headers": ("", "Profiled sheet", "Timber", "Steel picket"),
-             "rows": [("Price installed", "€70–135/m", "€90–160/m", "€85–155/m"),
+             "rows": [("Price installed", "€70–135/m", "€65–160/m", "€85–155/m"),
                       ("Privacy", "Very high", "High", "Medium to high, depends on the gap"),
                       ("Wind", "High wind load", "Close boarding takes a high load", "Lower when there are gaps"),
                       ("Upkeep", "Minimal", "Refresh the finish from time to time", "Minimal"),

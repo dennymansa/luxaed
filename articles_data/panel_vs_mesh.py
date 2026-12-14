@@ -21,12 +21,12 @@ ARTICLE = {
         "h1": "Võrkaed<br><em>või 3D paneelaed?</em>",
         "lead": "Mõlemad aiad lasevad läbi valgust ja tuult, kuid aastate jooksul käituvad nad erinevalt. Rullvõrk on soodsam ja järgib maapinda, paneelaed on jäigem, püsib kauem sirge ja näeb korrastatum välja.",
         "direct": ("Pika, kaldega või tagumise piiri jaoks valige rullvõrk, tänava poole ja koeraga hoovi 3D paneelaed.",
-                   'Meie hinnatabelis maksab rullvõrkaed koos paigaldusega 25–45 €/jm ja 3D paneelaed 35–60 €/jm, nii et 50 m piiril on vahe tavaliselt 500–750 eurot. Rullvõrk püsib sirge ainult toestatud nurgapostide ja õige pingutusega, jäik paneel hoiab kuju ise. Kui te pole veel kindel, kas vajate üldse läbipaistvat aeda, alustage <a href="/kuidas-valida-aeda/">aia valiku juhendist</a>.'),
+                   'Meie hinnatabelis maksab rullvõrkaed koos paigaldusega 25–45 €/jm ja 3D paneelaed 30–60 €/jm, nii et 50 m piiril on vahe tavaliselt 250–750 eurot. Rullvõrk püsib sirge ainult toestatud nurgapostide ja õige pingutusega, jäik paneel hoiab kuju ise. Kui te pole veel kindel, kas vajate üldse läbipaistvat aeda, alustage <a href="/kuidas-valida-aeda/">aia valiku juhendist</a>.'),
         "blocks": [
             {"type": "table", "tag": "Võrdlus", "h": "Rullvõrk ja 3D paneelid kõrvuti",
              "headers": ("", "Rullvõrkaed", "3D paneelaed"),
-             "rows": [("Hind koos paigaldusega", "25–45 €/jm", "35–60 €/jm"),
-                      ("50 m aed", "1 250–2 250 €", "1 750–3 000 €"),
+             "rows": [("Hind koos paigaldusega", "25–45 €/jm", "30–60 €/jm"),
+                      ("50 m aed", "1 250–2 250 €", "1 500–3 000 €"),
                       ("Ehitus", "Võrk pingutatakse postide vahele, üla- ja alaservas pingutustraat", "Jäigad keevitatud paneelid, post iga paneeli otsas"),
                       ("Kuju aastate pärast", "Püsib sirge, kui nurgad on toestatud ja pingutus õige", "Ei vaju, kuid näitab kohe iga kerkinud posti"),
                       ("Kaldega krunt", "Järgib laugjat kallet ja ebatasast maad", "Paigaldatakse astmetena või kalde järgi"),
@@ -66,7 +66,7 @@ ARTICLE = {
                            'Ka kerge võrkaed võib vajada ehitusteatist. Kui aia ehitamisega kaasnevad kaevetööd sügavamal kui 30 cm, on ehitusseadustiku lisa 1 järgi vaja ehitusteatist ja ehitusprojekti, olgu täiteks võrk või paneel. Kuidas teatis esitada, selgitab <a href="/aia-ehitusteatis/">ehitusteatise juhend</a>.']),
                        ("Väravad", [
                            "Väravad tasub planeerida koos aiaga. Paneelaia jalg- ja sõiduvärav tehakse tavaliselt sama paneeli ja tooniga, rullvõrkaia väravad aga võrk- või paneeltäitega raamis. Väravapost on alati tugevam ja sügavama alusega kui aiapost, sest värava raskus ja liikumine koormavad seda pidevalt.",
-                           "Lühikesel tänavafrondil maksab värav rohkem kui aed ise. Meie hinnatabeli järgi maksab 20 m 3D paneelaeda 700–1 200 €, automaatikaga liugvärav aga 2 100–3 000 €. Kui automaatika tuleb alles hiljem, laske kaablile kaitsetoru maasse panna juba aia ehitamisel."])],
+                           "Lühikesel tänavafrondil maksab värav rohkem kui aed ise. Meie hinnatabeli järgi maksab 20 m 3D paneelaeda 600–1 200 €, automaatikaga liugvärav aga 2 100–3 000 €. Kui automaatika tuleb alles hiljem, laske kaablile kaitsetoru maasse panna juba aia ehitamisel."])],
              "sources": ["tehn", "ehs", "lisa1"]},
             {"type": "text", "tag": "Planeering", "h": "Kus võrk- ja paneelaed on lubatud",
              "paras": ["Kuna mõlemad aiad on läbipaistvad, vastavad need tavaliselt ka planeeringutele, mis nõuavad aialt läbipaistvust. Näiteks Saku, Keila ja Maardu planeeringute järgi peab aed olema vähemalt 25% ulatuses läbipaistev ja Harku vallas tohib eramu võrkaed olla kuni 1,5 m kõrge.",
@@ -74,14 +74,14 @@ ARTICLE = {
              "sources": ["saku", "keila", "maardu", "harku", "tallinn", "nomme"]},
             {"type": "sections", "tag": "Hind", "h": "Mis maksab ja millest hind sõltub",
              "items": [("Pikema piiri hind", [
-                           '100 m piiril maksab rullvõrkaed koos materjali ja tavapaigaldusega 2 500–4 500 € ja 3D paneelaed 3 500–6 000 €. Kõik hinnad ja näidisarvutused leiate <a href="/hinnad/">hinnatabelist</a>.']),
+                           '100 m piiril maksab rullvõrkaed koos materjali ja tavapaigaldusega 2 500–4 500 € ja 3D paneelaed 3 000–6 000 €. Kõik hinnad ja näidisarvutused leiate <a href="/hinnad/">hinnatabelist</a>.']),
                        ("Mis muudab lõpphinda", [
                            "Rullvõrgu hinda tõstavad nurgad, sest iga nurk ja lõpp vajab tugevat toestatud posti. Paneelaia hinda tõstavad kõrgus, aluslauad ja kalle, sest astmetega paigaldus nõuab rohkem tööd. Mõlemal juhul lisanduvad väravad, vana aia eemaldamine ja äravedu ning pinnase eripärad, näiteks paekivi või vesine savi.",
                            "Täpse hinna anname kirjalikus pakkumises pärast tasuta mõõdistust. Soovi korral arvutame mõlemad variandid ja ka kombinatsiooni, et näeksite vahet kogu aia, mitte ühe meetri kaupa."]),
                        ("Hooldus", [
                            "Kumbki aed ei vaja värvimist. Kord aastas tasub üle vaadata postid, klambrid ja pingutus ning trimmeri või niiduki tekitatud kriimud üle värvida, et rooste ei hakkaks katte alt levima. Rullvõrku saab vajadusel järele pingutada, paneelaias vaadake kevadel üle, kas mõni post on kerkinud."])]},
             {"type": "cards", "tag": "Meie soovitus", "h": "Mida me ise soovitame", "cols": 2,
-             "items": [("Tänava poole paneel, tagapiirile rullvõrk", "120 m krundipiiri puhul, millest 25 m jääb tänava poole, maksab see kombinatsioon meie hinnatabeli järgi 3 250–5 775 €. Ainult rullvõrk maksaks 3 000–5 400 € ja ainult paneelaed 4 200–7 200 €, nii et korrastatud tänavafront lisab vaid paarsada eurot."),
+             "items": [("Tänava poole paneel, tagapiirile rullvõrk", "120 m krundipiiri puhul, millest 25 m jääb tänava poole, maksab see kombinatsioon meie hinnatabeli järgi 3 125–5 775 €. Ainult rullvõrk maksaks 3 000–5 400 € ja ainult paneelaed 3 600–7 200 €, nii et korrastatud tänavafront lisab vaid paarsada eurot."),
                        ("Nurgapostide pealt ei tasu kokku hoida", "Rullvõrgu eluea määravad nurga- ja lõpp-postid ning nende toestus. Pakkumine, kus nurgad on toestamata, tähendab sageli järelpingutamist juba paari talve pärast."),
                        ("Kaldel otsustab mõõdistus", "Kas paneelid tulevad astmetena või kalde järgi, selgub kõrguste mõõtmisel. Näitame enne tööd, kui suured vahed astmete alla jäävad ja kuidas me need sulgeme."),
                        ("Mõelge väravatele kohe", "Sama täitega väravad teevad aiast terviku ja väravapostid saab kohe tugevama alusega õigesse kohta. Hiljem lisatud värav tähendab sageli aia osalist lahtivõtmist.")]},
@@ -94,7 +94,7 @@ ARTICLE = {
                        ("Koer pääseb alt läbi", "Alumine vahe jäi liiga suureks ja aluslauda ei paigaldatud.")]},
         ],
         "faq": [
-            ("Kas 3D paneelaed on rullvõrgust palju kallim?", "Meie hinnatabelis on rullvõrkaed 25–45 €/jm ja 3D paneelaed 35–60 €/jm koos paigaldusega. 50 m piiril on vahe tavaliselt 500–750 eurot, kuid väravad ja nurgad mõjutavad lõpphinda sageli rohkem kui aia tüüp."),
+            ("Kas 3D paneelaed on rullvõrgust palju kallim?", "Meie hinnatabelis on rullvõrkaed 25–45 €/jm ja 3D paneelaed 30–60 €/jm koos paigaldusega. 50 m piiril on vahe tavaliselt 250–750 eurot, kuid väravad ja nurgad mõjutavad lõpphinda sageli rohkem kui aia tüüp."),
             ("Kumb püsib kauem sirge?", "Õigesti paigaldatud paneelaed, sest jäik paneel ei veni ega vaju. Rullvõrk püsib sirge siis, kui nurga- ja lõpp-postid on toestatud ja pingutustraadid korralikult pingul. Pinnase liikumise järel võib rullvõrk vajada järelpingutamist, paneelaias tuleb kerkinud post uuesti loodida."),
             ("Kuidas vältida vahet paneeli all?", "Tasandage aiajoon enne paigaldust ja seadke postid nii, et paneeli alaserv jääks maapinna lähedale. Kaldel jäävad astmete alla kolmnurksed vahed, mis suletakse betoonist aluslaua või pinnasega. Koeraga hoovis tasub aluslaud lisada kogu aia ulatuses."),
             ("Kas vanad rullvõrgu postid sobivad 3D paneelidele?", "Tavaliselt mitte. Paneel vajab posti iga paneeli otsas ja sobivaid kinnitusi, vanad postid on aga sageli teise vahega, maapinna juurest roostes või viltu. Mõõdistusel vaatame, kas mõnda neist saab kasutada."),
@@ -114,12 +114,12 @@ ARTICLE = {
         "h1": "Сетка-рабица<br><em>или 3D-панели?</em>",
         "lead": "Оба забора пропускают свет и ветер, но с годами ведут себя по-разному. Сетка дешевле и повторяет рельеф, а забор из 3D-панелей жёстче, дольше остаётся ровным и выглядит аккуратнее.",
         "direct": ("Для длинной границы, склона или задней стороны участка выбирайте сетку-рабицу, а для фасада и двора с собакой 3D-панели.",
-                   'В нашем прайсе забор из рулонной сетки с установкой стоит 25–45 €/м, а из 3D-панелей 35–60 €/м, поэтому на границе 50 м разница обычно составляет 500–750 евро. Сетка остаётся ровной только при укреплённых угловых столбах и правильном натяжении, а жёсткая панель держит форму сама. Если вы ещё не решили, нужен ли вам вообще прозрачный забор, начните с <a href="/ru/kak-vybrat-zabor/">руководства по выбору забора</a>.'),
+                   'В нашем прайсе забор из рулонной сетки с установкой стоит 25–45 €/м, а из 3D-панелей 30–60 €/м, поэтому на границе 50 м разница обычно составляет 250–750 евро. Сетка остаётся ровной только при укреплённых угловых столбах и правильном натяжении, а жёсткая панель держит форму сама. Если вы ещё не решили, нужен ли вам вообще прозрачный забор, начните с <a href="/ru/kak-vybrat-zabor/">руководства по выбору забора</a>.'),
         "blocks": [
             {"type": "table", "tag": "Сравнение", "h": "Рулонная сетка и 3D-панели рядом",
              "headers": ("", "Рулонная сетка", "3D-панели"),
-             "rows": [("Цена с установкой", "25–45 €/м", "35–60 €/м"),
-                      ("Забор 50 м", "1 250–2 250 €", "1 750–3 000 €"),
+             "rows": [("Цена с установкой", "25–45 €/м", "30–60 €/м"),
+                      ("Забор 50 м", "1 250–2 250 €", "1 500–3 000 €"),
                       ("Конструкция", "Сетка натянута между столбами, по верху и низу натяжная проволока", "Жёсткие сварные панели, столб на каждом стыке"),
                       ("Форма через годы", "Ровная, если углы укреплены и натяжение правильное", "Не провисает, но сразу выдаёт каждый поднявшийся столб"),
                       ("Участок со склоном", "Повторяет плавный склон и неровности", "Ставится ступенями или по уклону"),
@@ -159,7 +159,7 @@ ARTICLE = {
                            'Даже лёгкому сетчатому забору может понадобиться уведомление. Если при установке забора ведутся земляные работы глубже 30 см, по приложению 1 к строительному кодексу нужны уведомление о строительстве (ehitusteatis) и проект, будь то сетка или панели. Как подать уведомление, объясняем в <a href="/ru/razreshenie-na-zabor/">статье о разрешении на забор</a>.']),
                        ("Ворота", [
                            "Ворота лучше планировать вместе с забором. Калитку и въездные ворота для забора из 3D-панелей обычно делают с той же панелью и в том же цвете, а для сетки с сетчатым или панельным заполнением в раме. Воротный столб всегда мощнее обычного и стоит на более глубоком основании, потому что вес и движение ворот постоянно его нагружают.",
-                           "На коротком фасаде ворота обходятся дороже самого забора. По нашему прайсу 20 м забора из 3D-панелей стоят 700–1 200 €, а откатные ворота с автоматикой 2 100–3 000 €. Если автоматику поставите позже, попросите заложить защитную трубу для кабеля уже при строительстве забора."])],
+                           "На коротком фасаде ворота обходятся дороже самого забора. По нашему прайсу 20 м забора из 3D-панелей стоят 600–1 200 €, а откатные ворота с автоматикой 2 100–3 000 €. Если автоматику поставите позже, попросите заложить защитную трубу для кабеля уже при строительстве забора."])],
              "sources": ["tehn", "ehs", "lisa1"]},
             {"type": "text", "tag": "Планировка", "h": "Где разрешены сетчатые и панельные заборы",
              "paras": ["Оба забора прозрачные, поэтому обычно подходят и там, где планировка требует прозрачности. Например, по планировкам Саку, Кейлы и Маарду забор должен быть прозрачным не менее чем на 25%, а в волости Харку сетчатый забор у частного дома может быть высотой до 1,5 м.",
@@ -167,14 +167,14 @@ ARTICLE = {
              "sources": ["saku", "keila", "maardu", "harku", "tallinn", "nomme"]},
             {"type": "sections", "tag": "Цена", "h": "Сколько стоит и от чего зависит цена",
              "items": [("Цена длинной границы", [
-                           'Для границы 100 м забор из рулонной сетки с материалом и стандартным монтажом стоит 2 500–4 500 €, а из 3D-панелей 3 500–6 000 €. Все цены и примеры расчёта собраны в <a href="/ru/ceny/">прайсе</a>.']),
+                           'Для границы 100 м забор из рулонной сетки с материалом и стандартным монтажом стоит 2 500–4 500 €, а из 3D-панелей 3 000–6 000 €. Все цены и примеры расчёта собраны в <a href="/ru/ceny/">прайсе</a>.']),
                        ("Что меняет итоговую цену", [
                            "Цену сетчатого забора повышают углы, потому что каждому углу и концу нужен мощный столб с подкосами. Цену забора из панелей повышают высота, цокольные плиты и склон, потому что монтаж ступенями требует больше работы. В обоих случаях добавляются ворота, демонтаж и вывоз старого забора и особенности грунта, например известняк или мокрая глина.",
                            "Точную цену указываем в письменном предложении после бесплатного замера. По желанию считаем оба варианта и комбинацию, чтобы вы видели разницу для всего забора, а не за один метр."]),
                        ("Уход", [
                            "Ни один из этих заборов не нужно красить. Раз в год стоит осмотреть столбы, хомуты и натяжение, а царапины от триммера или газонокосилки закрасить, чтобы ржавчина не пошла под покрытие. Сетку при необходимости можно подтянуть, а на заборе из панелей весной проверьте, не поднялся ли какой-нибудь столб."])]},
             {"type": "cards", "tag": "Наш совет", "h": "Что мы советуем", "cols": 2,
-             "items": [("Панели к улице, сетка сзади", "Если периметр участка 120 м, из них 25 м со стороны улицы, такая комбинация по нашему прайсу стоит 3 250–5 775 €. Только сетка обошлась бы в 3 000–5 400 €, только 3D-панели в 4 200–7 200 €, так что аккуратный фасад добавляет всего пару сотен евро."),
+             "items": [("Панели к улице, сетка сзади", "Если периметр участка 120 м, из них 25 м со стороны улицы, такая комбинация по нашему прайсу стоит 3 125–5 775 €. Только сетка обошлась бы в 3 000–5 400 €, только 3D-панели в 3 600–7 200 €, так что аккуратный фасад добавляет всего пару сотен евро."),
                        ("Не экономьте на угловых столбах", "Срок службы сетчатого забора определяют угловые и концевые столбы с подкосами. Предложение без подкосов на углах часто означает подтяжку сетки уже через пару зим."),
                        ("На склоне решает замер", "Ставить панели ступенями или по уклону, становится ясно после замера высот. До работ покажем, какие зазоры останутся под ступенями и как мы их закроем."),
                        ("Думайте о воротах сразу", "Ворота с тем же заполнением делают забор цельным, а воротные столбы сразу встают на место с усиленным основанием. Ворота, добавленные позже, часто означают частичную разборку забора.")]},
@@ -187,7 +187,7 @@ ARTICLE = {
                        ("Собака пролезает снизу", "Нижний зазор оставили слишком большим и не поставили цокольную плиту.")]},
         ],
         "faq": [
-            ("3D-забор намного дороже сетки-рабицы?", "В нашем прайсе рулонная сетка стоит 25–45 €/м, а 3D-панели 35–60 €/м с установкой. На границе 50 м разница обычно составляет 500–750 евро, но ворота и углы часто влияют на итог сильнее, чем тип забора."),
+            ("3D-забор намного дороже сетки-рабицы?", "В нашем прайсе рулонная сетка стоит 25–45 €/м, а 3D-панели 30–60 €/м с установкой. На границе 50 м разница обычно составляет 250–750 евро, но ворота и углы часто влияют на итог сильнее, чем тип забора."),
             ("Что дольше остаётся ровным?", "Правильно установленный забор из 3D-панелей, потому что жёсткая панель не растягивается и не провисает. Сетка остаётся ровной, если угловые и концевые столбы укреплены подкосами, а натяжная проволока хорошо натянута. После подвижек грунта сетку может понадобиться подтянуть, а поднявшийся столб панельного забора заново выставить."),
             ("Как избежать зазора под панелью?", "Выровняйте линию забора до монтажа и выставьте столбы так, чтобы низ панели был близко к земле. На склоне под ступенями остаются треугольные зазоры, их закрывают бетонной цокольной плитой или грунтом. Если во дворе собака, цокольную плиту стоит поставить по всей длине."),
             ("Подойдут ли старые столбы от сетки для 3D-панелей?", "Обычно нет. Панели нужен столб на каждом стыке и подходящие крепления, а старые столбы часто стоят с другим шагом, проржавели у земли или покосились. На замере посмотрим, можно ли использовать какие-то из них."),
@@ -207,12 +207,12 @@ ARTICLE = {
         "h1": "Chain-link<br><em>or 3D mesh panels?</em>",
         "lead": "Both fences let light and wind through, but they age very differently. Roll mesh costs less and follows the ground, while 3D mesh panels are stiffer, stay straight for longer and look tidier.",
         "direct": ("Choose roll mesh for a long, sloping or rear boundary, and 3D mesh panels for the street side or a garden with a dog.",
-                   'In our price guide, a roll-mesh fence costs €25–45/m installed and a 3D panel fence €35–60/m, so on a 50 m boundary the difference is usually €500–750. Roll mesh only stays straight with braced corner posts and correct tension, while a rigid panel holds its own shape. If you are not yet sure you want a see-through fence at all, start with our <a href="/en/how-to-choose-a-fence/">guide to choosing a fence</a>.'),
+                   'In our price guide, a roll-mesh fence costs €25–45/m installed and a 3D panel fence €30–60/m, so on a 50 m boundary the difference is usually €250–750. Roll mesh only stays straight with braced corner posts and correct tension, while a rigid panel holds its own shape. If you are not yet sure you want a see-through fence at all, start with our <a href="/en/how-to-choose-a-fence/">guide to choosing a fence</a>.'),
         "blocks": [
             {"type": "table", "tag": "Comparison", "h": "Chain-link and 3D mesh panels side by side",
              "headers": ("", "Chain-link / roll mesh", "3D mesh panels"),
-             "rows": [("Price installed", "€25–45/m", "€35–60/m"),
-                      ("50 m fence", "€1,250–2,250", "€1,750–3,000"),
+             "rows": [("Price installed", "€25–45/m", "€30–60/m"),
+                      ("50 m fence", "€1,250–2,250", "€1,500–3,000"),
                       ("Construction", "Mesh tensioned between posts, line wires top and bottom", "Rigid welded panels, a post at every joint"),
                       ("Shape after years", "Straight if the corners are braced and the tension is right", "Does not sag, but shows every lifted post at once"),
                       ("Sloping plot", "Follows a gentle slope and uneven ground", "Stepped or raked"),
@@ -252,7 +252,7 @@ ARTICLE = {
                            'Even a light mesh fence may need a building notice. If building it involves digging deeper than 30 cm, Annex 1 of the Building Code requires a building notice and a design, whether the infill is mesh or panels. Our <a href="/en/fence-permit/">fence permit guide</a> explains how to file one.']),
                        ("Gates", [
                            "Plan the gates with the fence. A 3D panel fence usually gets pedestrian and vehicle gates in the same panel and colour, and roll mesh gets mesh or panel infill in a frame. Gate posts are always heavier and set deeper than fence posts, because the weight and movement of the gate load them constantly.",
-                           "On a short frontage the gate costs more than the fence: in our price guide, 20 m of 3D panel fence costs €700–1,200 and an automated sliding gate €2,100–3,000. If automation comes later, have a cable duct laid while the fence is built."])],
+                           "On a short frontage the gate costs more than the fence: in our price guide, 20 m of 3D panel fence costs €600–1,200 and an automated sliding gate €2,100–3,000. If automation comes later, have a cable duct laid while the fence is built."])],
              "sources": ["tehn", "ehs", "lisa1"]},
             {"type": "text", "tag": "Planning", "h": "Where mesh and panel fences are allowed",
              "paras": ["Both fences are see-through, so they usually satisfy plans that require transparency: the Saku, Keila and Maardu plans ask for at least 25%, and in Harku Municipality a mesh fence at a house may be up to 1.5 m tall.",
@@ -260,14 +260,14 @@ ARTICLE = {
              "sources": ["saku", "keila", "maardu", "harku", "tallinn", "nomme"]},
             {"type": "sections", "tag": "Price", "h": "What it costs and what drives the price",
              "items": [("Prices for a longer boundary", [
-                           'On a 100 m boundary, roll mesh comes to €2,500–4,500 and 3D mesh panels to €3,500–6,000, including materials and standard installation. All prices and worked examples are in our <a href="/en/prices/">price guide</a>.']),
+                           'On a 100 m boundary, roll mesh comes to €2,500–4,500 and 3D mesh panels to €3,000–6,000, including materials and standard installation. All prices and worked examples are in our <a href="/en/prices/">price guide</a>.']),
                        ("What changes the final price", [
                            "Corners add to the cost of roll mesh, since every corner and end needs a heavy braced post. Height, gravel boards and slope add to the cost of panels, since stepped installation takes more work. Both depend on gates, removal and disposal of the old fence, and ground conditions such as limestone or waterlogged clay.",
                            "The exact price comes in a written quote after a free site visit, and on request we price both options and a combination so you can compare whole fences rather than metres."]),
                        ("Maintenance", [
                            "Neither fence needs painting. Once a year, check the posts, clamps and tension, and touch up strimmer or mower scratches before rust spreads under the coating. Roll mesh can be re-tensioned; on a panel fence, check each spring that no post has lifted."])]},
             {"type": "cards", "tag": "Our advice", "h": "What we recommend", "cols": 2,
-             "items": [("Panels at the front, roll mesh at the back", "On a 120 m boundary with 25 m facing the street, this mix costs €3,250–5,775 in our price guide, against €3,000–5,400 for roll mesh all round and €4,200–7,200 for panels all round. A tidy frontage adds only a couple of hundred euros."),
+             "items": [("Panels at the front, roll mesh at the back", "On a 120 m boundary with 25 m facing the street, this mix costs €3,125–5,775 in our price guide, against €3,000–5,400 for roll mesh all round and €3,600–7,200 for panels all round. A tidy frontage adds only a couple of hundred euros."),
                        ("Don't save on corner posts", "Braced corner and end posts decide how long roll mesh lasts. A quote without bracing often means re-tensioning within a couple of winters."),
                        ("On a slope, the site visit decides", "Whether panels are stepped or raked becomes clear once the levels are measured, and we show you in advance how big the gaps under the steps will be and how we will close them."),
                        ("Plan the gates now", "Gates with the same infill make the fence look like one piece, and their posts go in the right place on stronger footings. Adding a gate later often means taking part of the fence apart.")]},
@@ -280,7 +280,7 @@ ARTICLE = {
                        ("The dog gets out underneath", "The bottom gap was left too large and no gravel board was fitted.")]},
         ],
         "faq": [
-            ("Are 3D panels much more expensive than roll mesh?", "In our price guide, roll mesh is €25–45/m and 3D panels €35–60/m installed. On a 50 m boundary the difference is usually €500–750, but gates and corners often affect the total more than the fence type."),
+            ("Are 3D panels much more expensive than roll mesh?", "In our price guide, roll mesh is €25–45/m and 3D panels €30–60/m installed. On a 50 m boundary the difference is usually €250–750, but gates and corners often affect the total more than the fence type."),
             ("Which stays straight for longer?", "A correctly installed 3D panel fence, because a rigid panel does not stretch or sag. Roll mesh stays straight when the corner and end posts are braced and the line wires are properly tensioned. After ground movement roll mesh may need re-tensioning, while a lifted post on a panel fence has to be re-levelled."),
             ("How do I avoid a gap under the panels?", "Level the fence line before installation and set the posts so the bottom of each panel sits close to the ground. On a slope, the steps leave triangular gaps that are closed with a concrete gravel board or soil. With a dog in the garden, it is worth fitting gravel boards along the whole fence."),
             ("Can old chain-link posts be reused for 3D panels?", "Usually not. Panels need a post at every joint and matching fixings, while old posts are often at a different spacing, rusted at ground level or leaning. At the site visit we check whether any of them can be reused."),

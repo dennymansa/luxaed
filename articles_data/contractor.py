@@ -147,7 +147,7 @@ ARTICLE = {
                  ]),
                  ("3. Mis täpselt on hinnas?", [
                      "Pakkumised erinevad kõige rohkem ridade poolest, mis ühes on ja teises puuduvad: vana aia eemaldus ja äravedu, pinnasetööd kaldel, transport, väravad, automaatika ja elektritööd.",
-                     "Meie hinnatabeli järgi maksab 30 m puitaeda 2 700–4 800 €, kuid koos tiibvärava ja jalgväravaga maksab kogu projekt 4 650–8 050 €. Võrrelge pakkumisi rida-realt ja vaadake <a href=\"/hinnad/\">aia ja värava hindu</a>, et teada, millisesse vahemikku tavaline lahendus jääb.",
+                     "Meie hinnatabeli järgi maksab 30 m puitaeda 1 950–4 800 €, kuid koos tiibvärava ja jalgväravaga maksab kogu projekt 3 900–8 050 €. Võrrelge pakkumisi rida-realt ja vaadake <a href=\"/hinnad/\">aia ja värava hindu</a>, et teada, millisesse vahemikku tavaline lahendus jääb.",
                      "Ohumärk: „lisatööd vajadusel“ ilma ühikuhinnata. Laske kirja panna, mis juhtub, kui maast tuleb välja kivi või vana betoon, ja et lisatöö hind lepitakse kokku enne selle tegemist.",
                  ]),
                  ("4. Kuidas postid paigaldatakse?", [
@@ -258,7 +258,7 @@ ARTICLE = {
                  ]),
                  ("3. Что именно входит в цену?", [
                      "Больше всего предложения отличаются строками, которые есть в одном и отсутствуют в другом: демонтаж и вывоз старого забора, земляные работы на склоне, доставка, ворота, автоматика и электромонтаж.",
-                     "По нашему прайсу 30 м деревянного забора стоят 2 700–4 800 €, а вместе с распашными воротами и калиткой весь проект стоит 4 650–8 050 €. Сравнивайте предложения построчно и посмотрите <a href=\"/ru/ceny/\">цены на заборы и ворота</a>, чтобы понимать, в какой диапазон попадает обычное решение.",
+                     "По нашему прайсу 30 м деревянного забора стоят 1 950–4 800 €, а вместе с распашными воротами и калиткой весь проект стоит 3 900–8 050 €. Сравнивайте предложения построчно и посмотрите <a href=\"/ru/ceny/\">цены на заборы и ворота</a>, чтобы понимать, в какой диапазон попадает обычное решение.",
                      "Тревожный знак: «дополнительные работы по необходимости» без цены за единицу. Попросите записать, что будет, если в земле окажется камень или старый бетон, и что цену дополнительной работы согласуют до её выполнения.",
                  ]),
                  ("4. Как ставят столбы?", [
@@ -369,7 +369,7 @@ ARTICLE = {
                  ]),
                  ("3. What exactly is in the price?", [
                      "Quotes differ most in what one includes and another leaves out: removing and disposing of the old fence, groundwork on a slope, transport, gates, automation and electrical work.",
-                     "In our price guide, 30 m of timber fence costs €2,700–4,800, but with a swing gate and a pedestrian gate the project comes to €4,650–8,050. Compare line by line and check our <a href=\"/en/prices/\">fence and gate prices</a> for typical ranges.",
+                     "In our price guide, 30 m of timber fence costs €1,950–4,800, but with a swing gate and a pedestrian gate the project comes to €3,900–8,050. Compare line by line and check our <a href=\"/en/prices/\">fence and gate prices</a> for typical ranges.",
                      "Red flag: ‘extra work if needed’ with no unit price. Get in writing what happens if stones or old concrete turn up, and that extra work is agreed and priced first.",
                  ]),
                  ("4. How will the posts be set?", [

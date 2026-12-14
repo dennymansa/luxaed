@@ -99,10 +99,10 @@ OUTCOME_COPY = {
         },
         "profiled_sheet": {
             "name": "Изготовление и установка заборов из профнастила",
-            "title": "Установка забора из профнастила под ключ в Таллинне — LuxAed",
-            "desc": "Монтаж забора из профнастила под ключ в Таллинне и Харьюмаа: замер, профлист, металлический каркас, столбы, калитка и ворота. Точный расчёт после бесплатного замера.",
+            "title": "Забор из Профнастила в Таллинне от 70 €/м — LuxAed",
+            "desc": "Забор из профнастила под ключ в Таллинне и Харьюмаа: 70–135 € за погонный метр с материалом и стандартным монтажом. Замер, каркас, столбы, калитка и ворота.",
             "kicker": "Профнастил · профлист · изготовление и монтаж",
-            "h1": "Забор из профнастила<br><em>с установкой под ключ</em>",
+            "h1": "Забор из профнастила<br><em>с установкой под ключ в Таллинне</em>",
             "hero_prompt": "Хотите закрыть двор от посторонних взглядов?",
             "lead": "Не просто продадим профлист, а сделаем готовый забор. Бесплатно измерим участок, подберём материал и цвет, установим столбы и каркас, смонтируем профнастил, калитку и ворота.",
             "intro_h": "Больше приватности без сложного обслуживания",
@@ -116,10 +116,10 @@ OUTCOME_COPY = {
         },
         "gates": {
             "name": "Изготовление и установка автоматических ворот",
-            "title": "Установка автоматических ворот в Таллинне | LuxAed",
-            "desc": "Изготовим и установим автоматические откатные или распашные ворота в Таллинне и Харьюмаа. Монтаж, привод и настройка безопасности. Бесплатный замер.",
+            "title": "Автоматические ворота в Таллинне от 2 100 € | LuxAed",
+            "desc": "Установка автоматических ворот в Таллинне и Харьюмаа: откатные ворота с автоматикой 2 100–3 000 €, распашные 1 400–2 300 €, автоматика на существующие 500–1 250 €.",
             "kicker": "Автоматические ворота · изготовление · установка",
-            "h1": "Установка<br><em>автоматических ворот</em>",
+            "h1": "Установка<br><em>автоматических ворот в Таллинне</em>",
             "hero_prompt": "Хотите открывать въезд, не выходя из машины?",
             "lead": "Открывайте въезд с пульта, не выходя из машины. Откатные ворота с автоматикой и стандартным монтажом обычно стоят 2 100–3 000 €. LuxAed изготовит и установит откатные или распашные ворота для вашего забора в Таллинне и Харьюмаа. Подключим привод и фотоэлементы, а при необходимости добавим управление с телефона.",
             "intro_h": "Ворота, которыми удобно пользоваться каждый день",
@@ -170,10 +170,10 @@ OUTCOME_COPY = {
         },
         "profiled_sheet": {
             "name": "Profiilplekk-aia valmistamine ja paigaldus",
-            "title": "Profiilplekk-aia paigaldus võtmed kätte Tallinnas — LuxAed",
-            "desc": "Profiilplekk-aia valmistamine ja paigaldus Tallinnas ja Harjumaal: mõõdistus, metallkarkass, postid, profiilplekk, jalgvärav ja sõiduvärav.",
+            "title": "Profiilplekk-aed Tallinnas Alates 70 €/jm — LuxAed",
+            "desc": "Profiilplekk-aed võtmed kätte Tallinnas ja Harjumaal: 70–135 € jooksva meetri kohta koos materjali ja tavapaigaldusega. Postid, karkass, väravad.",
             "kicker": "Profiilplekk · aia valmistamine ja paigaldus",
-            "h1": "Profiilplekk-aed<br><em>koos paigaldusega</em>",
+            "h1": "Profiilplekk-aed<br><em>koos paigaldusega Tallinnas</em>",
             "hero_prompt": "Soovite hoovi võõraste pilkude eest varjata?",
             "lead": "Te ei saa ainult plekki, vaid valmis aia. Mõõdame krundi, valime materjali ja tooni, paigaldame postid ning karkassi ja teeme soovi korral ka jalg- ja sõiduvärava.",
             "intro_h": "Rohkem privaatsust vähese hooldusega",
@@ -187,10 +187,10 @@ OUTCOME_COPY = {
         },
         "gates": {
             "name": "Automaatväravate valmistamine ja paigaldus",
-            "title": "Automaatväravate ja aiaväravate paigaldus Tallinnas — LuxAed",
-            "desc": "Automaatväravate ja aiaväravate valmistamine ja paigaldus Tallinnas ning Harjumaal: liug- ja tiibväravad, jalgväravad, ajam, fotoelemendid ja juhtimine. Tasuta mõõdistus.",
+            "title": "Väravate Paigaldus Tallinnas: Liugvärav Alates 2 100 € — LuxAed",
+            "desc": "Automaatväravate paigaldus Tallinnas ja Harjumaal: automaatikaga liugvärav 2 100–3 000 €, tiibvärav 1 400–2 300 €, automaatika olemasolevale väravale 500–1 250 €.",
             "kicker": "Automaatväravad · valmistamine · paigaldus",
-            "h1": "Automaatväravate<br><em>paigaldus</em>",
+            "h1": "Automaatväravate<br><em>paigaldus Tallinnas</em>",
             "hero_prompt": "Soovite avada värava autost väljumata?",
             "lead": "Avage värav puldist, autost väljumata. Automaatikaga liugvärav maksab koos tavapaigaldusega tavaliselt 2 100–3 000 €. LuxAed valmistab ja paigaldab liug- ning tiibväravaid Tallinnas ja Harjumaal. Ühendame ajami ja fotoelemendid ning lisame vajadusel telefonist juhtimise.",
             "intro_h": "Väravad, mida on mugav iga päev kasutada",
@@ -241,10 +241,10 @@ OUTCOME_COPY = {
         },
         "profiled_sheet": {
             "name": "Profiled-sheet fence supply and installation",
-            "title": "Profiled-sheet fence installation in Tallinn | LuxAed",
-            "desc": "Complete corrugated or profiled-sheet fence installation in Tallinn and Harju County: measurement, steel frame, posts, coated sheets and matching gates.",
+            "title": "Profiled-Sheet Fences in Tallinn from €70/m | LuxAed",
+            "desc": "Profiled-sheet fences supplied and installed in Tallinn and Harju County: €70–135 per metre with materials and standard installation. Posts, frame and gates.",
             "kicker": "Profiled sheet · fence supply and installation",
-            "h1": "Profiled-sheet fence<br><em>supplied and installed</em>",
+            "h1": "Profiled-sheet fence<br><em>supplied and installed in Tallinn</em>",
             "hero_prompt": "Want to screen the garden from unwanted views?",
             "lead": "We provide the finished fence, not just the sheets. We measure the property, select the material and colour, install the posts and frame, and add matching pedestrian and vehicle gates if required.",
             "intro_h": "More privacy with straightforward maintenance",
@@ -258,10 +258,10 @@ OUTCOME_COPY = {
         },
         "gates": {
             "name": "Automatic gate manufacture and installation",
-            "title": "Automatic Gate Installation in Tallinn — LuxAed",
-            "desc": "Automatic sliding and swing gates installed in Tallinn and Harju County: manufacture, drive, photocells and controls. Free site measurement and quote.",
+            "title": "Automatic Gates in Tallinn: Sliding Gate from €2,100 — LuxAed",
+            "desc": "Automatic gates in Tallinn and Harju County: sliding gate with automation €2,100–3,000, swing gate €1,400–2,300, automation for an existing gate €500–1,250.",
             "kicker": "Automatic gates · manufacture · installation",
-            "h1": "Automatic gate<br><em>installation</em>",
+            "h1": "Automatic gate<br><em>installation in Tallinn</em>",
             "hero_prompt": "Want to open the entrance without leaving the car?",
             "lead": "Open the entrance by remote without leaving your car. LuxAed builds and installs sliding and swing gates in Tallinn and Harju County. We fit the drive and photocells, with optional phone controls to suit your system.",
             "intro_h": "Gates that are easy to use every day",
@@ -421,15 +421,15 @@ UI = {
 
 
 PRICE_FROM = {
-    "wood": {"et": ("Puitaed alates <b>90 €/jm</b> koos paigaldusega", "Puitaed maksab koos materjali ja tavapaigaldusega tavaliselt 90–160 €/jm."),
-             "ru": ("Деревянный забор от <b>90 €/м</b> с установкой", "Деревянный забор с материалом и стандартным монтажом обычно стоит 90–160 €/м."),
-             "en": ("Timber fence from <b>€90/m</b> installed", "A timber fence usually costs €90–160/m with materials and standard installation.")},
+    "wood": {"et": ("Puitaed alates <b>65 €/jm</b> koos paigaldusega", "Puitaed maksab koos materjali ja tavapaigaldusega tavaliselt 65–160 €/jm."),
+             "ru": ("Деревянный забор от <b>65 €/м</b> с установкой", "Деревянный забор с материалом и стандартным монтажом обычно стоит 65–160 €/м."),
+             "en": ("Timber fence from <b>€65/m</b> installed", "A timber fence usually costs €65–160/m with materials and standard installation.")},
     "roll_mesh": {"et": ("Rullvõrkaed alates <b>25 €/jm</b> koos paigaldusega", "Rullvõrkaed maksab koos materjali ja tavapaigaldusega tavaliselt 25–45 €/jm."),
                   "ru": ("Забор из сетки от <b>25 €/м</b> с установкой", "Забор из рулонной сетки с материалом и стандартным монтажом обычно стоит 25–45 €/м."),
                   "en": ("Roll-mesh fence from <b>€25/m</b> installed", "A roll-mesh fence usually costs €25–45/m with materials and standard installation.")},
-    "panel_mesh": {"et": ("3D paneelaed alates <b>35 €/jm</b> koos paigaldusega", "3D-paneelaed maksab koos materjali ja tavapaigaldusega tavaliselt 35–60 €/jm, 2D-paneelaed 50–85 €/jm. Näiteks 50 m 3D-paneelaeda maksab 1 750–3 000 €."),
-                   "ru": ("3D-панели от <b>35 €/м</b> с установкой", "Забор из 3D-панелей с материалом и стандартным монтажом обычно стоит 35–60 €/м, из 2D-панелей 50–85 €/м. Например, 50 м забора из 3D-панелей стоят 1 750–3 000 €."),
-                   "en": ("3D panel fence from <b>€35/m</b> installed", "A 3D panel fence usually costs €35–60/m with materials and standard installation, a 2D panel fence €50–85/m. For example, 50 m of 3D panel fencing costs €1,750–3,000.")},
+    "panel_mesh": {"et": ("3D paneelaed alates <b>30 €/jm</b> koos paigaldusega", "3D-paneelaed maksab koos materjali ja tavapaigaldusega tavaliselt 30–60 €/jm, 2D-paneelaed 50–85 €/jm. Näiteks 50 m 3D-paneelaeda maksab 1 500–3 000 €."),
+                   "ru": ("3D-панели от <b>30 €/м</b> с установкой", "Забор из 3D-панелей с материалом и стандартным монтажом обычно стоит 30–60 €/м, из 2D-панелей 50–85 €/м. Например, 50 м забора из 3D-панелей стоят 1 500–3 000 €."),
+                   "en": ("3D panel fence from <b>€30/m</b> installed", "A 3D panel fence usually costs €30–60/m with materials and standard installation, a 2D panel fence €50–85/m. For example, 50 m of 3D panel fencing costs €1,500–3,000.")},
     "steel_picket": {"et": ("Metall-lippaed alates <b>85 €/jm</b> koos paigaldusega", "Metall-lippaed maksab koos materjali ja tavapaigaldusega tavaliselt 85–155 €/jm."),
                      "ru": ("Металлический штакетник от <b>85 €/м</b> с установкой", "Забор из металлического штакетника с материалом и стандартным монтажом обычно стоит 85–155 €/м."),
                      "en": ("Steel picket fence from <b>€85/m</b> installed", "A steel picket fence usually costs €85–155/m with materials and standard installation.")},
@@ -481,7 +481,8 @@ def schema_blocks(lang, c):
     blocks = [
         _json({"@context": "https://schema.org", "@type": "Service", "serviceType": c["name"],
                "name": c["name"], "description": c["desc"], "url": DOMAIN + c["path"],
-               "inLanguage": lang, "provider": provider, "areaServed": ["Tallinn", "Harjumaa"]}),
+               "inLanguage": lang, "provider": provider, "areaServed": ["Tallinn", "Harjumaa"],
+               **({"offers": SERVICE_OFFERS[c["path"]]} if c["path"] in SERVICE_OFFERS else {})}),
         _json({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": _trail(lang, c, home_path)}),
         _json({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
@@ -661,6 +662,15 @@ def _sources(c, lang):
     return f'<p class="source-note">{label}: {links}. {checked}</p>'
 
 
+from service_offers import SERVICE_OFFERS
+
+FROM_HEIGHT_NOTE = {
+    "et": "Alates-hind kehtib 1,2 m kõrgusele aiale.",
+    "ru": "Цена «от» указана для забора высотой 1,2 м.",
+    "en": "The from-price is for a 1.2 m high fence.",
+}
+
+
 def render_service(lang, c):
     c = dict(c)
     service_key = PATH_TO_KEY.get(c["path"])
@@ -715,7 +725,8 @@ def render_service(lang, c):
     if price_range and "€" not in price_lead:
         if price_lead == u["price_p"]:
             price_lead = u["price_p"].split(". ", 1)[1]
-        price_lead = f"{price_range} {price_lead}"
+        note = FROM_HEIGHT_NOTE[lang] if any(u_ in price_range for u_ in ("/jm", "/m", "/м")) else ""
+        price_lead = f"{price_range} {note + ' ' if note else ''}{price_lead}"
     price_url, price_label = PRICE_PAGE[lang]
     hero_price = f'<a class="hero-price" href="{price_url}">{price_badge} <span>· {price_label} →</span></a>' if price_badge else ""
     area_text, area_url, area_label = AREA_LINE[lang]

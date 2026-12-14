@@ -85,7 +85,7 @@ ARTICLE = {
                  ]),
                  ("10. Võrreldakse ainult jooksva meetri hinda", [
                      "Jooksva meetri hind sobib esimeseks võrdluseks, kuid lõpphinna määravad väravad, nurgad, kalle, pinnas, vana aia eemaldus ja äravedu. Pakkumine, kus neid ridu pole, tundub odavam.",
-                     "Meie hinnatabeli järgi maksab 40 m 3D paneelaeda 1 400–2 400 €, kuid koos automaatikaga liugvärava ja jalgväravaga maksab kogu projekt 4 050–6 350 € ja üle poole sellest moodustavad väravad. Küsige kirjalikku pakkumist, kus iga töö on eraldi real, ja võrrelge rida-realt; hinnavahemikud leiate lehelt <a href=\"/hinnad/\">aia ja värava hinnad</a>.",
+                     "Meie hinnatabeli järgi maksab 40 m 3D paneelaeda 1 200–2 400 €, kuid koos automaatikaga liugvärava ja jalgväravaga maksab kogu projekt 3 850–6 350 € ja üle poole sellest moodustavad väravad. Küsige kirjalikku pakkumist, kus iga töö on eraldi real, ja võrrelge rida-realt; hinnavahemikud leiate lehelt <a href=\"/hinnad/\">aia ja värava hinnad</a>.",
                  ]),
              ]},
             {"type": "text", "tag": "Seadus", "h": "Mida veel seadusest teada",
@@ -193,7 +193,7 @@ ARTICLE = {
                  ]),
                  ("10. Сравнивают только цену за метр", [
                      "Цена за погонный метр удобна для первого сравнения, но итог определяют ворота, углы, уклон, грунт, демонтаж старого забора и вывоз. Предложение без этих строк кажется дешевле.",
-                     "По нашему прайсу 40 м забора из 3D-панелей стоят 1 400–2 400 €, а вместе с откатными воротами с автоматикой и калиткой весь проект стоит 4 050–6 350 €, и больше половины суммы приходится на ворота. Просите письменное предложение, где каждая работа указана отдельной строкой, и сравнивайте построчно; диапазоны цен есть на странице <a href=\"/ru/ceny/\">цены на заборы и ворота</a>.",
+                     "По нашему прайсу 40 м забора из 3D-панелей стоят 1 200–2 400 €, а вместе с откатными воротами с автоматикой и калиткой весь проект стоит 3 850–6 350 €, и больше половины суммы приходится на ворота. Просите письменное предложение, где каждая работа указана отдельной строкой, и сравнивайте построчно; диапазоны цен есть на странице <a href=\"/ru/ceny/\">цены на заборы и ворота</a>.",
                  ]),
              ]},
             {"type": "text", "tag": "Закон", "h": "Что ещё важно знать из закона",
@@ -301,7 +301,7 @@ ARTICLE = {
                  ]),
                  ("10. Only the price per metre is compared", [
                      "The price per metre is fine for a first look, but gates, corners, slope, ground, old-fence removal and disposal decide the total. A quote without those lines looks cheaper.",
-                     "In our price guide, 40 m of 3D panel fence costs €1,400–2,400, but with an automated sliding gate and a pedestrian gate the project comes to €4,050–6,350, more than half of it for the gates. Ask for an itemised written quote and compare line by line; the ranges are on our <a href=\"/en/prices/\">fence and gate prices</a> page.",
+                     "In our price guide, 40 m of 3D panel fence costs €1,200–2,400, but with an automated sliding gate and a pedestrian gate the project comes to €3,850–6,350, more than half of it for the gates. Ask for an itemised written quote and compare line by line; the ranges are on our <a href=\"/en/prices/\">fence and gate prices</a> page.",
                  ]),
              ]},
             {"type": "text", "tag": "The law", "h": "What else the law says",

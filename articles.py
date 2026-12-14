@@ -127,8 +127,8 @@ def hub_page(lang):
                 cards.append((target, title, text))
         section = "section help-links section--alt" if i % 2 == 0 else "section help-links"
         parts.append(_help_cards(HUB_LEAD_TAG[lang], group, cards, section))
-    parts.append(teaser(lang))
-    parts.append(_cta(cta_h2, cta_text, cta_href, cta_button))
+    # the live hub pages carry the concrete-guide teaser and the closing CTA on one line
+    parts.append(teaser(lang) + _cta(cta_h2, cta_text, cta_href, cta_button))
     page(lang, HUB_ROW[lang], c["title"], c["desc"], "\n".join(parts), None, c["image"])
 
 

@@ -169,7 +169,7 @@ ARTICLE = {
              "intro": 'Kiilis peab tänavapoolne aed olema osaliselt läbipaistev puitaed ja Nõmmes on see üldjuhul hõre puitlippaed või hekiga võrkaed, nii et metall- ja paneelaiad sobivad seal pigem kruntide vahele. Hinnad on meie <a href="/hinnad/">hinnatabelist</a> ning sisaldavad materjali ja tavapaigaldust.',
              "items": [
                  ("3D ja 2D paneelaed", [
-                     'Paneelaed on läbipaistev ja sobib enamiku tabelis toodud planeeringutega; valige paneel, millega aed koos vahe ja postiotstega jääb lubatud kõrguse sisse. Tallinna miljööaladel keevispaneelaeda sobivaks ei peeta. <a href="/aiad/paneelaed/">3D paneelaed</a> maksab 35–60 €/jm, jäigem 2D paneelaed 50–85 €/jm.']),
+                     'Paneelaed on läbipaistev ja sobib enamiku tabelis toodud planeeringutega; valige paneel, millega aed koos vahe ja postiotstega jääb lubatud kõrguse sisse. Tallinna miljööaladel keevispaneelaeda sobivaks ei peeta. <a href="/aiad/paneelaed/">3D paneelaed</a> maksab 30–60 €/jm, jäigem 2D paneelaed 50–85 €/jm.']),
                  ("Rullvõrkaed", [
                      "Võrkaed on läbipaistev ja kõige soodsam, 25–45 €/jm. See sobib hästi külg- ja tagapiirile, sest mitu planeeringut, näiteks Kiili ja Nõmme oma, lubab kruntide vahel võrkaeda. Tänava poole kombineerige see hekiga, kui planeering seda eeldab."]),
                  ("Metall-lippaed", [
@@ -177,7 +177,7 @@ ARTICLE = {
                  ("Varbaed", [
                      'Keevitatud <a href="/aiad/metallaed/">varbaed</a> on läbipaistev ka tänava poole ja sobib sinna, kus planeering nõuab õhulist aeda, kuid soovite esinduslikku ja vastupidavat lahendust. Hind on 140–280 €/jm. Miljööalal peab ka metallaia kujundus sobima ajaloolise asumi ilmega.']),
                  ("Puitaed", [
-                     "Osaliselt läbipaistev puitaed on mitmes planeeringus eelistatud: Harku ja Kiili nimetavad seda otse ning Viimsi soovitab puitmajale puitaeda. Läbipaistmatu plankaed on Harkus, Viimsis ja Kiilis lubatud vaid erandina, näiteks müratõkkena. Puitaed maksab 90–160 €/jm."]),
+                     "Osaliselt läbipaistev puitaed on mitmes planeeringus eelistatud: Harku ja Kiili nimetavad seda otse ning Viimsi soovitab puitmajale puitaeda. Läbipaistmatu plankaed on Harkus, Viimsis ja Kiilis lubatud vaid erandina, näiteks müratõkkena. Puitaed maksab 65–160 €/jm."]),
                  ("Profiilplekk-aed", [
                      'Profiilplekk on läbipaistmatu, seega ei sobi see sinna, kus planeering nõuab läbipaistvust. Sauel ei tehta läbipaistmatut aeda reeglina üldse ning Rae valla põhjaosas lubatakse kinnist aeda kuni 1,8 m ainult müratõkkena. Enne <a href="/kinnine-aed/">kinnise aia</a> tellimist küsige vallalt kinnitust. Hind on 70–135 €/jm.']),
              ],
@@ -327,7 +327,7 @@ ARTICLE = {
              "intro": 'В Кийли уличный забор должен быть частично прозрачным деревянным, а в Нымме это обычно редкий деревянный штакетник или сетка с живой изгородью, поэтому металлические и панельные заборы там лучше ставить между участками. Цены взяты из нашего <a href="/ru/ceny/">прайса</a> и включают материал и стандартный монтаж.',
              "items": [
                  ("3D- и 2D-панели", [
-                     'Забор из сварных панелей прозрачный и подходит под большинство планировок из таблицы; выбирайте панель так, чтобы весь забор с зазором и столбами уложился в допустимую высоту. В районах miljööala Таллинна сварные панели считаются неподходящими. <a href="/ru/zabory/2d-3d-setka/">Забор из 3D-панелей</a> стоит 35–60 €/м, более жёсткий 2D 50–85 €/м.']),
+                     'Забор из сварных панелей прозрачный и подходит под большинство планировок из таблицы; выбирайте панель так, чтобы весь забор с зазором и столбами уложился в допустимую высоту. В районах miljööala Таллинна сварные панели считаются неподходящими. <a href="/ru/zabory/2d-3d-setka/">Забор из 3D-панелей</a> стоит 30–60 €/м, более жёсткий 2D 50–85 €/м.']),
                  ("Сетка-рабица", [
                      "Сетка прозрачна и дешевле всего, 25–45 €/м. Она хорошо подходит для боковых и задней границ, потому что многие планировки, например в Кийли и Нымме, допускают сетку между участками. Со стороны улицы сочетайте её с живой изгородью, если этого ждёт планировка."]),
                  ("Металлический штакетник", [
@@ -335,7 +335,7 @@ ARTICLE = {
                  ("Сварной прутковый забор", [
                      '<a href="/ru/zabory/prutkovye/">Прутковый забор</a> прозрачен и со стороны улицы, поэтому подходит там, где планировка требует лёгкого забора, а вам нужен представительный и прочный вариант. Цена составляет 140–280 €/м. В районе miljööala его дизайн тоже должен соответствовать облику исторического района.']),
                  ("Деревянный забор", [
-                     "Частично прозрачный деревянный забор в нескольких планировках считается предпочтительным: Харку и Кийли называют его прямо, а Виймси рекомендует деревянный забор для деревянного дома. Глухой дощатый забор в Харку, Виймси и Кийли допускается только как исключение, например как шумовой барьер. Деревянный забор стоит 90–160 €/м."]),
+                     "Частично прозрачный деревянный забор в нескольких планировках считается предпочтительным: Харку и Кийли называют его прямо, а Виймси рекомендует деревянный забор для деревянного дома. Глухой дощатый забор в Харку, Виймси и Кийли допускается только как исключение, например как шумовой барьер. Деревянный забор стоит 65–160 €/м."]),
                  ("Профнастил", [
                      'Профнастил непрозрачен, поэтому не подходит там, где планировка требует прозрачности. В Сауэ глухие заборы, как правило, не ставят вообще, а в северной части Раэ глухой забор до 1,8 м допускается только как шумовой барьер. Прежде чем заказывать <a href="/ru/gluhoj-zabor/">глухой забор</a>, получите подтверждение волости. Цена составляет 70–135 €/м.']),
              ],
@@ -485,7 +485,7 @@ ARTICLE = {
              "intro": 'In Kiili the street side must be a partly transparent timber fence, and in Nõmme it is generally sparse timber pickets or mesh with a hedge, so metal and panel fences suit those places better between plots. Prices are from our <a href="/en/prices/">price guide</a> and include materials and standard installation.',
              "items": [
                  ("3D and 2D mesh panels", [
-                     'A mesh panel fence is see-through and fits most plans in the table; choose a panel height that keeps the whole fence, gap and post tops included, within the limit. Welded panels are not considered suitable in Tallinn\'s milieu-value areas. A <a href="/en/fences/mesh/">3D mesh panel fence</a> costs €35–60/m and the stiffer 2D panel €50–85/m.']),
+                     'A mesh panel fence is see-through and fits most plans in the table; choose a panel height that keeps the whole fence, gap and post tops included, within the limit. Welded panels are not considered suitable in Tallinn\'s milieu-value areas. A <a href="/en/fences/mesh/">3D mesh panel fence</a> costs €30–60/m and the stiffer 2D panel €50–85/m.']),
                  ("Roll mesh / chain-link", [
                      "Mesh is see-through and the least expensive option at €25–45/m. It works well on side and rear boundaries, because several plans, such as Kiili's and Nõmme's, allow mesh between plots. On the street side, combine it with a hedge where the plan expects one."]),
                  ("Steel picket fence", [
@@ -493,7 +493,7 @@ ARTICLE = {
                  ("Welded metal-bar fence", [
                      'A welded <a href="/en/fences/metal-bar/">metal-bar fence</a> stays see-through on the street side, so it suits plans that require an open fence when you want a sturdy, representative look. It costs €140–280/m; in a milieu-value area its design must also suit the historic surroundings.']),
                  ("Timber fence", [
-                     "A partly transparent timber fence is the preferred option in several plans: Harku and Kiili name it directly, and Viimsi recommends timber fences for timber houses. A solid close-boarded fence is allowed in Harku, Viimsi and Kiili only as an exception, such as a noise barrier. A timber fence costs €90–160/m."]),
+                     "A partly transparent timber fence is the preferred option in several plans: Harku and Kiili name it directly, and Viimsi recommends timber fences for timber houses. A solid close-boarded fence is allowed in Harku, Viimsi and Kiili only as an exception, such as a noise barrier. A timber fence costs €65–160/m."]),
                  ("Profiled-sheet fence", [
                      'Profiled sheet is opaque, so it does not work where the plan requires transparency. Saue generally allows no opaque fences, and northern Rae allows a solid fence up to 1.8 m only as a noise barrier. Before ordering a <a href="/en/privacy-fence/">privacy fence</a>, get the municipality\'s confirmation. It costs €70–135/m.']),
              ],

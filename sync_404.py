@@ -89,8 +89,9 @@ __SHARED_SCRIPTS__
 <!-- LUX_404_COOKIE_END -->'''.replace(
     "__COOKIE_BANNER__", build_pages.cookie_banner("et")
 ).replace(
-    "__SHARED_SCRIPTS__", build_pages.SCRIPTS
-)
+    "__SHARED_SCRIPTS__", build_pages.SCRIPTS.replace("\n" + build_pages.SPEED_SCRIPT, "")
+) + "\n" + build_pages.SPEED_SCRIPT
+html = re.sub(r'\s*<script defer src="/assets/vercel-speed\.js[^"]*"></script>', '', html)
 html, count = re.subn(
     r'(</body>)',
     lambda match: cookie_block + '\n' + match.group(1),

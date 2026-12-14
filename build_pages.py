@@ -49,9 +49,16 @@ def webp_sources(image_name):
     return mobile_source + f'<source type="image/webp" srcset="/img/{image_name}.webp">'
 
 
+# Gallery photos whose JPG is the heavy original: the live pages serve the WebP (kept from the live site, 14.12).
+WEBP_FIRST = {"luxaed-varbaed-gate-v2", "luxaed-rullvork-slope-v1", "luxaed-rullvork-corner-v1",
+              "luxaed-vorkaed-roll-v1", "luxaed-varbaed-v1", "luxaed-paneelaed-2d-v1",
+              "luxaed-metall-lippaed-vertical-v1"}
+
+
 def image_fallback(image_name):
     """Return a real fallback asset; a few commissioned visuals are WebP-only."""
-    ext = ".jpg" if os.path.exists(os.path.join(SITE, "img", image_name + ".jpg")) else ".webp"
+    has_jpg = os.path.exists(os.path.join(SITE, "img", image_name + ".jpg"))
+    ext = ".jpg" if has_jpg and image_name not in WEBP_FIRST else ".webp"
     return f"/img/{image_name}{ext}"
 
 def service_tiles_html(lang):
@@ -500,7 +507,8 @@ SCRIPTS += f'\n<script src="/assets/lead-form.js?v={LEAD_FORM_VERSION}" defer></
 VERCEL_ANALYTICS = ('<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>'
                     '\n<script defer src="/_vercel/insights/script.js"></script>')
 SCRIPTS += '\n' + VERCEL_ANALYTICS
-SCRIPTS += '\n<script defer src="/assets/vercel-speed.js?v=8f03fba3"></script>'
+SPEED_SCRIPT = '<script defer src="/assets/vercel-speed.js?v=8f03fba3"></script>'
+SCRIPTS += '\n' + SPEED_SCRIPT
 
 FAVICON = ("data:image/svg+xml,%3Csvg%20xmlns%3D%27http://www.w3.org/2000/svg%27%20viewBox%3D%270%200%2026%2026%27%20fill%3D%27none%27%20stroke%3D%27%23b5542e%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%2022%20H22%27/%3E%3Cpath%20d%3D%27M8%2022%20V9%20M18%2022%20V9%27/%3E%3Cpath%20d%3D%27M8%209%20Q13%204.5%2018%209%27/%3E%3Cpath%20d%3D%27M11%2022%20V11%20M15%2022%20V11%20M13%2022%20V10%27/%3E%3C/svg%3E")
 
