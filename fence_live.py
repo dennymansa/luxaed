@@ -37,9 +37,9 @@ GLUE_CSS = """
  .lxb span{display:block;margin-top:4px;font-size:11.5px;line-height:1.3;color:#d9c9bc}
  .lxf-formhome{padding-bottom:20px!important}
 }
-/* nothing may widen the page on phones (iPhone side-to-side movement); the scene also only pans vertically */
-html,body{max-width:100%}body{overflow-x:hidden;overflow-x:clip}
-.lxf{overflow-x:clip;touch-action:pan-y pinch-zoom}
+/* the scene only pans vertically. No overflow clipping on body or on the scene: on iPhone Safari it makes the pinned
+   scene shake while scrolling (Denis's video, 15.12). Nothing on the page is wider than the screen (checked at 375/390). */
+.lxf{touch-action:pan-y pinch-zoom}
 """
 GLUE_JS = """(function(){var slot=document.querySelector('.lxf-over .form-slot'),grid=slot&&slot.parentNode,home=document.getElementById('lxfFormHome'),mq=matchMedia('(max-width:760px)');if(!slot)return;
 var mc=document.querySelector('.mob-call');if(mc&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){mc.classList.toggle('lxf-off',e.isIntersecting)})},{rootMargin:'0px 0px -8% 0px'}).observe(slot)}

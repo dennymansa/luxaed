@@ -85,7 +85,9 @@ CSS = """/* LuxAed fence scene: the fence builds around a still house in 10 step
  .lxf{height:220vh;height:220svh}
  /* iPhone Safari: the stage takes the tallest window height (bars hidden) once, so nothing grows or shrinks when the
     bars slide away; the card, ticks and texts keep clear of the bars by the difference between the two heights */
- .lxf-st{height:100vh;height:100lvh;--lxf-bars:0px}
+ .lxf-st{position:absolute;top:0;left:0;right:0;height:100vh;height:100lvh;--lxf-bars:0px;transform:translateZ(0)}
+ .lxf-st.lxf-fix{position:fixed}
+ .lxf-st.lxf-end{top:auto;bottom:0}
  @supports (height:1lvh){.lxf-st{--lxf-bars:calc(100lvh - 100svh)}}
  .lxf-formhome{position:relative;z-index:5}
  .lxf-st>.lxf-over{position:absolute;top:0;left:0;right:0;bottom:var(--lxf-bars);z-index:3;will-change:opacity}
@@ -130,7 +132,8 @@ function paint(v,top,ct){var x=Math.min(N-1,v*(N-1)*(D?1.04:1.14)),op=[1],k;
  var lit=op[N-1],ev=Math.min(1,x/(N-2));if(dusk)put(dusk,'d','opacity',(0.15*ev*(1-lit)).toFixed(3));if(tint)put(tint,'t','opacity',Math.min(1,x/(N-1)).toFixed(3));
  var c=v>0.97?N-1:Math.min(N-1,Math.round(Math.max(0,x-0.35)));
  if(c!==cur){cur=c;C.forEach(function(e,j){e.classList.toggle('lxf-on',j===c)});K.forEach(function(e,j){e.classList.toggle('lxf-on',j<=c)})}}
-function tick(){var top=s.getBoundingClientRect().top,ct=over?card.getBoundingClientRect().top:0;want=prog(top);if(R)now=want;else{now+=(want-now)*0.16;if(Math.abs(want-now)<0.0008)now=want}paint(now,top,ct);if(now!==want&&seen)requestAnimationFrame(tick);else run=false}
+var mode='';function pinMode(top){if(!phone.matches){if(mode){mode='';st.classList.remove('lxf-fix','lxf-end')}return}var m=top>0?'a':(top<-(s.offsetHeight-H)?'e':'f');if(m!==mode){mode=m;st.classList.toggle('lxf-fix',m==='f');st.classList.toggle('lxf-end',m==='e')}}
+function tick(){var top=s.getBoundingClientRect().top,ct=over?card.getBoundingClientRect().top:0;pinMode(top);want=prog(top);if(R||phone.matches)now=want;else{now+=(want-now)*0.16;if(Math.abs(want-now)<0.0008)now=want}paint(now,top,ct);if(now!==want&&seen)requestAnimationFrame(tick);else run=false}
 function on(){if(!seen||run)return;run=true;requestAnimationFrame(tick)}
 if('IntersectionObserver' in window)new IntersectionObserver(function(es){seen=es[0].isIntersecting;if(seen)on()},{rootMargin:'200px 0px'}).observe(s);
 var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;size()}on()});phone.addEventListener&&phone.addEventListener('change',function(){last={};size();on()});
