@@ -62,10 +62,10 @@ CSS = """/* LuxAed fence scene: the fence builds around a still house in 10 step
 .lxf-st{position:-webkit-sticky;position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff;contain:paint}
 .lxf-frame{position:absolute;inset:0}
 .lxf-tallbg,.lxf-tint{display:none}
-.lxf-box{position:absolute;left:50%;top:50%;width:max(100vw,177.8vh);width:max(100vw,177.8svh);aspect-ratio:16/9;transform:translate(-50%,-50%) scale(var(--lxf-z,1.08));transform-origin:50% 70%;will-change:transform}
+.lxf-box{position:absolute;left:50%;top:50%;width:max(100vw,177.8vh);width:max(100vw,177.8svh);aspect-ratio:16/9;transform:translate(-50%,-50%)}
 .lxf-box img{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none;opacity:0;visibility:hidden}
 .lxf-box img:first-child{opacity:1;visibility:visible}
-.lxf-dusk{position:absolute;inset:0;background:#141c3c;opacity:0;pointer-events:none}
+.lxf-dusk{position:absolute;inset:0;background:#141c3c;opacity:0;pointer-events:none;will-change:opacity}
 .lxf-vg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 60%,rgba(26,19,16,0) 55%,rgba(26,19,16,.5) 100%),linear-gradient(180deg,rgba(26,19,16,.6) 0%,rgba(26,19,16,.15) 30%,rgba(26,19,16,0) 50%,rgba(26,19,16,.65) 100%)}
 /* step card: fixed size and place; only the text inside crossfades */
 .lxf-card{position:absolute;left:50%;bottom:32px;margin-left:-230px;width:460px;height:112px;box-sizing:border-box;border-radius:18px;background:rgba(26,19,16,.84);border:1px solid rgba(255,255,255,.16);overflow:hidden}
@@ -84,10 +84,10 @@ CSS = """/* LuxAed fence scene: the fence builds around a still house in 10 step
 @media(max-width:760px){
  .lxf{height:220vh;height:220svh}
  .lxf-formhome{position:relative;z-index:5}
- .lxf-st>.lxf-over{position:absolute;top:0;left:0;right:0;bottom:0;z-index:3}
- .lxf-frame{inset:auto;left:50%;top:50%;width:max(100vw,56.25vh);width:max(100vw,56.25svh);aspect-ratio:887/1577;transform:translate(-50%,-50%) scale(var(--lxf-z,1.08));transform-origin:50% 62%;will-change:transform}
+ .lxf-st>.lxf-over{position:absolute;top:0;left:0;right:0;bottom:0;z-index:3;will-change:opacity}
+ .lxf-frame{inset:auto;left:50%;top:50%;width:max(100vw,56.25vh);width:max(100vw,56.25svh);aspect-ratio:887/1577;transform:translate(-50%,-50%)}
  .lxf-tallbg{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none}
- .lxf-tint{display:block;position:absolute;inset:0;background:rgba(12,18,40,.4);opacity:0}
+ .lxf-tint{display:block;position:absolute;inset:0;background:rgba(12,18,40,.4);opacity:0;will-change:opacity}
  .lxf-box{left:-22.77%;top:26%;width:151.52%;height:47.94%;aspect-ratio:auto;transform:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%)}
  .lxf-vg{background:linear-gradient(180deg,rgba(26,19,16,.5) 0%,rgba(26,19,16,.05) 30%,rgba(26,19,16,0) 65%,rgba(26,19,16,.45) 100%)}
  .lxf-card{left:14px;margin-left:0;width:calc(100% - 184px);height:52px;bottom:calc(16px + env(safe-area-inset-bottom));border-radius:14px}
@@ -120,11 +120,10 @@ function paint(v,top,ct){var x=Math.min(N-1,v*(N-1)*(D?1.04:1.14)),op=[1],k;
   var g=pin?to<0.35:top+overH<ct-8;if(g!==go){go=g;s.classList.toggle('lxf-go',g)}}for(k=1;k<N;k++)op.push(Math.max(0,Math.min(1,(x-(k-1))/0.7)));
  /* a layer is hidden when transparent or covered: by a full opaque layer above it, or (for the growing bands of steps 5-8) by a wider band above it */
  var top1=0,band=-1;for(k=N-1;k>=0;k--){if(op[k]>=1&&!CL[k]){top1=k;break}}for(k=N-1;k>top1;k--){if(op[k]>=1&&CL[k]){band=k;break}}
- for(k=1;k<N;k++){var o=op[k],show=o>0&&k>=top1&&!(CL[k]&&band>k);put(L[k],'o'+k,'opacity',o.toFixed(3));put(L[k],'v'+k,'visibility',show?'visible':'hidden');put(L[k],'w'+k,'willChange',o>0&&o<1?'opacity':'auto')}
+ for(k=1;k<N;k++){var o=op[k],show=o>0&&k>=top1&&!(CL[k]&&band>k);put(L[k],'o'+k,'opacity',o.toFixed(3));put(L[k],'v'+k,'visibility',show?'visible':'hidden');put(L[k],'w'+k,'willChange',show?'opacity':'auto')}
  put(L[0],'v0','visibility',top1===0?'visible':'hidden');
  /* evening comes evenly: a dusk layer grows with every step, and on step 10 hands over to the lit evening frame */
  var lit=op[N-1],ev=Math.min(1,x/(N-2));if(dusk)put(dusk,'d','opacity',(0.15*ev*(1-lit)).toFixed(3));if(tint)put(tint,'t','opacity',Math.min(1,x/(N-1)).toFixed(3));
- var z=(1.08-0.08*v).toFixed(4);put(box,'zb','transform',phone.matches?'none':'translate(-50%,-50%) scale('+z+')');put(frame,'zf','transform',phone.matches?'translate(-50%,-50%) scale('+z+')':'');
  var c=v>0.97?N-1:Math.min(N-1,Math.round(Math.max(0,x-0.35)));
  if(c!==cur){cur=c;C.forEach(function(e,j){e.classList.toggle('lxf-on',j===c)});K.forEach(function(e,j){e.classList.toggle('lxf-on',j<=c)})}}
 function tick(){var top=s.getBoundingClientRect().top,ct=over?card.getBoundingClientRect().top:0;want=prog(top);if(R)now=want;else{now+=(want-now)*0.16;if(Math.abs(want-now)<0.0008)now=want}paint(now,top,ct);if(now!==want&&seen)requestAnimationFrame(tick);else run=false}
