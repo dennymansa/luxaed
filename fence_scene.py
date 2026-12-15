@@ -83,17 +83,21 @@ CSS = """/* LuxAed fence scene: the fence builds around a still house in 10 step
 .lxf-hero.lxf-go .lxf-card,.lxf-hero.lxf-go .lxf-ticks{opacity:1}
 @media(max-width:760px){
  .lxf{height:220vh;height:220svh}
+ /* iPhone Safari: the stage takes the tallest window height (bars hidden) once, so nothing grows or shrinks when the
+    bars slide away; the card, ticks and texts keep clear of the bars by the difference between the two heights */
+ .lxf-st{height:100vh;height:100lvh;--lxf-bars:0px}
+ @supports (height:1lvh){.lxf-st{--lxf-bars:calc(100lvh - 100svh)}}
  .lxf-formhome{position:relative;z-index:5}
- .lxf-st>.lxf-over{position:absolute;top:0;left:0;right:0;bottom:0;z-index:3;will-change:opacity}
- .lxf-frame{inset:auto;left:50%;top:50%;width:max(100vw,56.25vh);width:max(100vw,56.25svh);aspect-ratio:887/1577;transform:translate(-50%,-50%)}
+ .lxf-st>.lxf-over{position:absolute;top:0;left:0;right:0;bottom:var(--lxf-bars);z-index:3;will-change:opacity}
+ .lxf-frame{inset:auto;left:50%;top:50%;width:max(100vw,56.25vh);width:max(100vw,56.25lvh);aspect-ratio:887/1577;transform:translate(-50%,-50%)}
  .lxf-tallbg{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none}
  .lxf-tint{display:block;position:absolute;inset:0;background:rgba(12,18,40,.4);opacity:0;will-change:opacity}
  .lxf-box{left:-22.77%;top:26%;width:151.52%;height:47.94%;aspect-ratio:auto;transform:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%)}
  .lxf-vg{background:linear-gradient(180deg,rgba(26,19,16,.5) 0%,rgba(26,19,16,.05) 30%,rgba(26,19,16,0) 65%,rgba(26,19,16,.45) 100%)}
- .lxf-card{left:14px;margin-left:0;width:calc(100% - 184px);height:52px;bottom:calc(16px + env(safe-area-inset-bottom));border-radius:14px}
+ .lxf-card{left:14px;margin-left:0;width:calc(100% - 184px);height:52px;bottom:calc(16px + var(--lxf-bars) + env(safe-area-inset-bottom));border-radius:14px}
  .lxf-cap{left:14px;right:14px;top:0;height:52px;display:flex;align-items:center;gap:10px}
  .lxf-cap span{flex:none}.lxf-cap b{font-size:16px;margin:0}.lxf-cap i{display:none}
- .lxf-ticks{left:14px;margin-left:0;width:auto;justify-content:flex-start;bottom:calc(80px + env(safe-area-inset-bottom))}.lxf-ticks i{width:16px}}
+ .lxf-ticks{left:14px;margin-left:0;width:auto;justify-content:flex-start;bottom:calc(80px + var(--lxf-bars) + env(safe-area-inset-bottom))}.lxf-ticks i{width:16px}}
 @media(prefers-reduced-motion:reduce){.lxf-cap{transition:none}}
 """
 
@@ -115,8 +119,8 @@ function place(){var want=!!over&&phone.matches;if(want===pin)return;pin=want;if
 function size(){place();H=st.offsetHeight;overH=over?over.offsetHeight:0;if(over&&phone.matches){var Y=Math.round(H*0.30),E=Math.round(H*0.15);D=Math.round(H*0.9);s.style.height=(H+D-E+Y)+'px';if(fh)fh.style.marginTop=(-Y)+'px'}else{D=0;s.style.height='';if(fh)fh.style.marginTop=''}}
 function prog(top){if(D)return Math.max(0,Math.min(1,-top/D));var h=s.offsetHeight-innerHeight;return h>0?Math.max(0,Math.min(1,-top/h)):1}
 function paint(v,top,ct){var x=Math.min(N-1,v*(N-1)*(D?1.04:1.14)),op=[1],k;
- /* phone: the texts stand still with the picture and fade out (no movement) over steps 6-8 so the finished fence is clear */
- if(over){var to=pin?Math.max(0,Math.min(1,1-(x-5.2)/2.3)):1;if(pin){put(over,'oo','opacity',to.toFixed(3));put(over,'ov','visibility',to>0?'visible':'hidden');put(over,'op','pointerEvents',to>0.5?'':'none')}
+ /* phone: the texts stand still with the picture and fade out (no movement) from step 3-4, gone by step 6 so the finished fence is clear */
+ if(over){var to=pin?Math.max(0,Math.min(1,1-(x-2.5)/3)):1;if(pin){put(over,'oo','opacity',to.toFixed(3));put(over,'ov','visibility',to>0?'visible':'hidden');put(over,'op','pointerEvents',to>0.5?'':'none')}
   var g=pin?to<0.35:top+overH<ct-8;if(g!==go){go=g;s.classList.toggle('lxf-go',g)}}for(k=1;k<N;k++)op.push(Math.max(0,Math.min(1,(x-(k-1))/0.7)));
  /* a layer is hidden when transparent or covered: by a full opaque layer above it, or (for the growing bands of steps 5-8) by a wider band above it */
  var top1=0,band=-1;for(k=N-1;k>=0;k--){if(op[k]>=1&&!CL[k]){top1=k;break}}for(k=N-1;k>top1;k--){if(op[k]>=1&&CL[k]){band=k;break}}
