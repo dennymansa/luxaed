@@ -103,9 +103,9 @@ if(!(fh&&fh.classList.contains('lxf-formhome')))fh=null;
 /* frames 2-10 load after the page, so the first screen stays fast */
 function loadRest(){L.forEach(function(im){if(im.dataset.srcset){im.srcset=im.dataset.srcset;im.removeAttribute('data-srcset')}if(im.decode)im.decode().catch(function(){})});}
 if(document.readyState==='complete')setTimeout(loadRest,200);else addEventListener('load',function(){setTimeout(loadRest,200)});
-/* phone with the first screen on top: all 10 steps happen while its texts scroll away (D px); then the scene stays
-   still while the form card below slides over its bottom (Y px), and only then everything scrolls on */
-function size(){if(over&&phone.matches){var H=st.offsetHeight,Y=Math.round(H*0.17);D=Math.max(H*0.5,over.offsetHeight-90);s.style.height=(H+D+Y)+'px';if(fh)fh.style.marginTop=(-Y)+'px'}else{D=0;s.style.height='';if(fh)fh.style.marginTop=''}}
+/* phone with the first screen on top: all 10 steps happen while its texts scroll away (D px); the form card starts
+   rising E px before that and slides over the bottom of the still scene up to 70 % of the screen (Y px), and only then everything scrolls on */
+function size(){if(over&&phone.matches){var H=st.offsetHeight,Y=Math.round(H*0.30),E=Math.round(H*0.15);D=Math.max(H*0.5,over.offsetHeight-90);s.style.height=(H+D-E+Y)+'px';if(fh)fh.style.marginTop=(-Y)+'px'}else{D=0;s.style.height='';if(fh)fh.style.marginTop=''}}
 function prog(){var r=s.getBoundingClientRect();if(D)return Math.max(0,Math.min(1,-r.top/D));var h=s.offsetHeight-innerHeight;return h>0?Math.max(0,Math.min(1,-r.top/h)):1}
 function paint(v){if(over)s.classList.toggle('lxf-go',over.getBoundingClientRect().bottom<card.getBoundingClientRect().top-8);
  var x=Math.min(N-1,v*(N-1)*(D?1.04:1.14));for(var k=1;k<N;k++){L[k].style.opacity=Math.max(0,Math.min(1,(x-(k-1))/0.7)).toFixed(3)}

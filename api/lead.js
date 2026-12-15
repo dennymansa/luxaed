@@ -337,8 +337,9 @@ export default async function handler(req, res){
     const primaryService = f('service',40);
     if(!serviceCodes.length && SVC[primaryService]) serviceCodes.push(primaryService);
     const validEmail = /^[^\s@]{1,80}@[^\s@]{1,120}\.[^\s@]{2,30}$/.test(email);
-    const invalidV2 = !submissionId || !serviceCodes.length || !name || phoneDigits.length < 7 || phoneDigits.length > 15 || !validEmail;
-    // Every public form is V2 now. Service, name, phone and email are mandatory:
+    const invalidV2 = !submissionId || !name || phoneDigits.length < 7 || phoneDigits.length > 15 || !validEmail;
+    // Every public form is V2 now. Name, phone and email are mandatory (the home form has no
+    // service buttons since 15.12.2026; the wish comes as free text in msg):
     // the email address is where the customer confirmation goes. Address, photos
     // and the comment stay optional to keep the mobile form short.
     if(!isV2 || invalidV2){
