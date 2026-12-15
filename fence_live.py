@@ -74,7 +74,8 @@ def home_form(h, lang):
     head, more, href, items = PRICES[lang]
     card = (f'<div class="lxp"><div class="lxp-h"><span>{head}</span><a href="{href}">{more}</a></div><div class="lxp-g">'
             + "".join(f'<div class="lxp-c"><div class="lxp-n">{a}</div><div class="lxp-p">{b}</div></div>' for a, b in items) + '</div></div>')
-    h, n = re.subn(r'<span class="form-tag">[^<]*</span>', card, h, count=1)
+    # Denis 15.12: the price card is removed again; the old label stays out too, nothing in its place
+    h, n = re.subn(r'<span class="form-tag">[^<]*</span>', '', h, count=1)
     assert n == 1, "tag"
     perks = '<div class="lxb">' + "".join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in PERKS[lang]) + '</div>'
     end = '</form>\n</div></div>\n<!-- LEAD_FORM_END -->'
