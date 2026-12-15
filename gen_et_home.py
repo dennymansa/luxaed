@@ -155,6 +155,7 @@ home_inner=f'''<section class="hero">
   <p>Jätke päring või helistage. Tuleme tasuta mõõdistusele ja ütleme täpse hinna.</p>
   <div class="hero-btns"><a class="btn btn-accent" href="#form">Küsi pakkumist →</a><a class="btn btn-ghost" href="tel:{TEL}">Helista {PHONE}</a></div></div></section>'''
 page("/","Aia ehitus ja väravate paigaldus Tallinnas | LuxAed","Aia ehitus ja väravate paigaldus Tallinnas ja Harjumaal: rullvõrkaed alates 25 €/jm, 3D-paneelaed alates 30 €/jm, puitaed alates 65 €/jm. Tasuta mõõdistus.", home_inner, sch=lb_schema+video_schema(home_video_items("et"),"et"))
+from fence_live import apply_home; apply_home("index.html", "et")  # fence scene as the first screen (15.12.2026)
 
 # ---------------- ET MEIST ----------------
 meist=f'''<section class="hero hero--compact">

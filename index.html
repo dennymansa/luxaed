@@ -38,8 +38,9 @@ gtag("set","url_passthrough",true);
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Vana posti eemaldamine", "description": "Vana posti eemaldamine. LuxAed, aiad ja väravad Tallinnas ja Harjumaal.", "thumbnailUrl": ["https://luxaed.ee/img/luxaed-reel-remont-poster.jpg"], "uploadDate": "2025-08-01T06:00:00Z", "duration": "PT57S", "contentUrl": "https://luxaed.ee/img/luxaed-reel-remont.mp4", "publisher": {"@type": "Organization", "name": "LuxAed", "logo": {"@type": "ImageObject", "url": "https://luxaed.ee/img/luxaed-logo.png"}}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http://www.w3.org/2000/svg%27%20viewBox%3D%270%200%2026%2026%27%20fill%3D%27none%27%20stroke%3D%27%23b5542e%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%2022%20H22%27/%3E%3Cpath%20d%3D%27M8%2022%20V9%20M18%2022%20V9%27/%3E%3Cpath%20d%3D%27M8%209%20Q13%204.5%2018%209%27/%3E%3Cpath%20d%3D%27M11%2022%20V11%20M15%2022%20V11%20M13%2022%20V10%27/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/img/luxaed-hero-mobile.webp" media="(max-width:760px)" fetchpriority="high"><link rel="preload" as="image" href="/img/luxaed-hero.webp" media="(min-width:761px)" fetchpriority="high">
+
 <link rel="preload" as="font" type="font/woff2" href="/fonts/caveat-var-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="/img/lxf-0-1600.webp" imagesrcset="/img/lxf-0-960.webp 960w, /img/lxf-0-1600.webp 1600w" imagesizes="(max-width:760px) 180vw, 100vw" media="(min-width:761px)" fetchpriority="high"><link rel="preload" as="image" href="/img/lxf-tall-736.webp" media="(max-width:760px)" fetchpriority="high">
 <style id="lux-css">@font-face{font-family:'Caveat';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/caveat-var-cyrillic-ext.woff2') format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/caveat-var-cyrillic.woff2') format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
 @font-face{font-family:'Caveat';font-style:normal;font-weight:400 700;font-display:swap;src:url('/fonts/caveat-var-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF}
@@ -942,7 +943,52 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .price-table tbody th a{color:inherit;text-decoration:underline;text-decoration-color:rgba(26,24,20,.25);text-underline-offset:3px}
 .price-table tbody th a:hover{color:var(--accent)}
 </style>
-<style>@media(max-width:760px){.hero-photo-bg{background-image:url('/img/luxaed-hero-mobile.webp')!important}}</style>
+<style id="lxf-css">/* LuxAed fence scene: the fence builds around a still house in 10 steps. Prefix lxf-, no dependencies. */
+.lxf{position:relative;height:300svh;background:#1a1310}
+.lxf-st{position:sticky;top:0;height:100svh;overflow:hidden;color:#fff}
+.lxf-frame{position:absolute;inset:0}
+.lxf-tallbg,.lxf-tint{display:none}
+.lxf-box{position:absolute;left:50%;top:50%;width:max(100vw,177.8svh);aspect-ratio:16/9;transform:translate(-50%,-50%) scale(var(--lxf-z,1.08));transform-origin:50% 70%;will-change:transform}
+.lxf-box img{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none;opacity:0;will-change:opacity}
+.lxf-box img:first-child{opacity:1}
+.lxf-dusk{position:absolute;inset:0;background:#223058;mix-blend-mode:multiply;opacity:0;pointer-events:none}
+.lxf-vg{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 90% at 50% 60%,rgba(26,19,16,0) 55%,rgba(26,19,16,.5) 100%),linear-gradient(180deg,rgba(26,19,16,.6) 0%,rgba(26,19,16,.15) 30%,rgba(26,19,16,0) 50%,rgba(26,19,16,.65) 100%)}
+/* step card: fixed size and place; only the text inside crossfades */
+.lxf-card{position:absolute;left:50%;bottom:32px;margin-left:-230px;width:460px;height:112px;box-sizing:border-box;border-radius:18px;background:rgba(26,19,16,.6);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);overflow:hidden}
+.lxf-cap{position:absolute;left:18px;right:18px;top:14px;opacity:0;transition:opacity 260ms cubic-bezier(.22,1,.36,1)}
+.lxf-cap.lxf-on{opacity:1}
+.lxf-cap span{display:block;color:#f0c9b5;font-weight:800;font-size:12px;line-height:16px;letter-spacing:.12em;font-variant-numeric:tabular-nums}
+.lxf-cap b{display:block;font-size:19px;line-height:24px;margin:2px 0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lxf-cap i{display:block;font-style:normal;font-size:14px;line-height:19px;color:#e8ddd4;max-height:38px;overflow:hidden}
+.lxf-ticks{position:absolute;left:50%;bottom:156px;margin-left:-139px;width:278px;display:flex;gap:6px;justify-content:center}
+.lxf-ticks i{display:block;width:22px;height:4px;border-radius:4px;background:rgba(255,255,255,.28);transition:background 200ms}
+.lxf-ticks i.lxf-on{background:#b5542e}
+/* hero mode: the first screen's texts and form sit over the scene; card and ticks appear once they scroll away */
+.lxf-over{position:absolute;top:0;left:0;right:0;z-index:3}
+.lxf-hero .lxf-card,.lxf-hero .lxf-ticks{opacity:0;transition:opacity 260ms cubic-bezier(.22,1,.36,1)}
+.lxf-hero.lxf-go .lxf-card,.lxf-hero.lxf-go .lxf-ticks{opacity:1}
+@media(max-width:760px){
+ .lxf{height:220svh}
+ .lxf-formhome{position:relative;z-index:5}
+ .lxf-frame{inset:auto;left:50%;top:50%;width:max(100vw,56.25svh);aspect-ratio:887/1577;transform:translate(-50%,-50%) scale(var(--lxf-z,1.08));transform-origin:50% 62%;will-change:transform}
+ .lxf-tallbg{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none}
+ .lxf-tint{display:block;position:absolute;inset:0;background:rgba(18,26,52,.42);mix-blend-mode:multiply;opacity:0}
+ .lxf-box{left:-22.77%;top:26%;width:151.52%;height:47.94%;aspect-ratio:auto;transform:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 10%,#000 90%,transparent 100%)}
+ .lxf-vg{background:linear-gradient(180deg,rgba(26,19,16,.5) 0%,rgba(26,19,16,.05) 30%,rgba(26,19,16,0) 65%,rgba(26,19,16,.45) 100%)}
+ .lxf-card{left:14px;margin-left:0;width:calc(100% - 184px);height:52px;bottom:calc(16px + env(safe-area-inset-bottom));border-radius:14px}
+ .lxf-cap{left:14px;right:14px;top:0;height:52px;display:flex;align-items:center;gap:10px}
+ .lxf-cap span{flex:none}.lxf-cap b{font-size:16px;margin:0}.lxf-cap i{display:none}
+ .lxf-ticks{left:14px;margin-left:0;width:auto;justify-content:flex-start;bottom:calc(80px + env(safe-area-inset-bottom))}.lxf-ticks i{width:16px}}
+@media(prefers-reduced-motion:reduce){.lxf-cap{transition:none}}
+
+.lxf.lxf-hero{margin-top:-72px}
+.lxf-over .hero{margin-top:0!important;background:none!important}
+.lxf-over .hero::before{background:linear-gradient(100deg,rgba(7,11,17,.82) 0%,rgba(8,14,24,.5) 42%,rgba(6,10,18,.12) 75%)!important}
+.lxf-formhome:empty{display:none}
+.mob-call{transition:opacity 220ms cubic-bezier(.22,1,.36,1),transform 220ms cubic-bezier(.22,1,.36,1)}.mob-call.lxf-off{opacity:0;transform:translateY(16px);pointer-events:none}
+@media(max-width:760px){.lxf-formhome{padding:0}.lxf-formhome .form-slot{margin:0}.lxf-formhome .form-card{margin:0;border-radius:22px 22px 0 0;box-shadow:0 -18px 40px -12px rgba(0,0,0,.45)}}
+</style>
+
 </head>
 <body>
 <!-- LUX_GTM_NOSCRIPT_START --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KFX8R68S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- LUX_GTM_NOSCRIPT_END -->
@@ -976,8 +1022,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
   <div class="lang-phones"><a href="tel:+37256958285"><span class="lp-fl">📞</span> +372 5695 8285</a></div>
 </div>
 <main id="main">
-<section class="hero">
-  <div class="hero-photo-bg"></div>
+<section class="lxf lxf-hero" aria-label="Aed ehitatakse kümne sammuga"><div class="lxf-st"><div class="lxf-frame"><picture><source media="(max-width:760px)" srcset="/img/lxf-tall-736.webp"><img class="lxf-tallbg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="736" height="1308" alt="" aria-hidden="true" fetchpriority="high" decoding="async"></picture><div class="lxf-tint"></div><div class="lxf-box"><img src="/img/lxf-0-1600.webp" srcset="/img/lxf-0-960.webp 960w, /img/lxf-0-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="Maja ilma aiata" fetchpriority="high" decoding="async"><img data-srcset="/img/lxf-M-960.webp 960w, /img/lxf-M-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async"><img data-srcset="/img/lxf-H-960.webp 960w, /img/lxf-H-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async"><img data-srcset="/img/lxf-P-960.webp 960w, /img/lxf-P-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async"><img data-srcset="/img/lxf-F-960.webp 960w, /img/lxf-F-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async" style="clip-path:polygon(0% 72.99%,61.3% 72.99%,61.3% 78.0%,93.1% 78.0%,93.1% 72.99%,100% 72.99%,100% 78.0%,0% 78.0%)"><img data-srcset="/img/lxf-F-960.webp 960w, /img/lxf-F-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async" style="clip-path:polygon(0% 68.314%,61.3% 68.314%,61.3% 78.0%,93.1% 78.0%,93.1% 68.314%,100% 68.314%,100% 78.0%,0% 78.0%)"><img data-srcset="/img/lxf-F-960.webp 960w, /img/lxf-F-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async" style="clip-path:polygon(0% 63.971999999999994%,61.3% 63.971999999999994%,61.3% 78.0%,93.1% 78.0%,93.1% 63.971999999999994%,100% 63.971999999999994%,100% 78.0%,0% 78.0%)"><img data-srcset="/img/lxf-F-960.webp 960w, /img/lxf-F-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async" style="clip-path:polygon(0% 61.3%,61.3% 61.3%,61.3% 78.0%,93.1% 78.0%,93.1% 61.3%,100% 61.3%,100% 78.0%,0% 78.0%)"><img data-srcset="/img/lxf-F-960.webp 960w, /img/lxf-F-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="" aria-hidden="true" decoding="async"><img data-srcset="/img/lxf-L-960.webp 960w, /img/lxf-L-1600.webp 1600w" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="Valmis aed ja värav õhtul" decoding="async"><div class="lxf-dusk"></div></div></div><div class="lxf-vg"></div><div class="lxf-ticks"><i class="lxf-on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><div class="lxf-card"><div class="lxf-cap lxf-on"><span>01 / 10</span><b>Krunt enne aeda</b><i>Maja on valmis, krundi esikülg on lahti.</i></div><div class="lxf-cap"><span>02 / 10</span><b>Märkimine</b><i>Tõmbame nööri ja märgime postide kohad.</i></div><div class="lxf-cap"><span>03 / 10</span><b>Postiaugud</b><i>Puurime augud alla külmumissügavust.</i></div><div class="lxf-cap"><span>04 / 10</span><b>Postid ja betoon</b><i>Postid loodi järgi, betoon postide ümber.</i></div><div class="lxf-cap"><span>05 / 10</span><b>Esimesed lipid</b><i>Alumised lipid paika, vahed ühtlased.</i></div><div class="lxf-cap"><span>06 / 10</span><b>Pool aeda</b><i>Lipid tõusevad rida rea haaval.</i></div><div class="lxf-cap"><span>07 / 10</span><b>Peaaegu valmis</b><i>Viimased read, kõik samas joones.</i></div><div class="lxf-cap"><span>08 / 10</span><b>Kõik lipid</b><i>Aed on täis, ava jääb väravale.</i></div><div class="lxf-cap"><span>09 / 10</span><b>Värav ja jalgvärav</b><i>Liugvärav ja jalgvärav samas toonis.</i></div><div class="lxf-cap"><span>10 / 10</span><b>Valmis</b><i>Postituled ja LED-riba aia all.</i></div></div></div><div class="lxf-over"><div class="hero">
+  
   <div class="wrap"><div class="hero-grid"><div>
     <div class="hero-kicker hand">Hei! Vajate uut aeda?</div>
     <div class="hero-trust"><span class="ht-stars">★★★★★</span><span class="ht-score">100% soovitab</span><span class="ht-sep">·</span><a class="ht-label" href="https://www.facebook.com/LuxxAed" target="_blank" rel="noopener">34 arvustust Facebookis</a></div>
@@ -1021,9 +1067,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 </div></div>
 <!-- LEAD_FORM_END --></div>
   <div class="hero-stats"><div class="hstat"><b>100%</b><span>soovitab Facebookis</span></div><div class="hstat"><b>34</b><span>arvustust</span></div><div class="hstat"><b>15+</b><span>aastat kogemust</span></div></div></div>
-</section>
-
-<section class="info-strip"><div class="wrap"><div class="info-inner">
+</div></div></section><div class="lxf-formhome" id="lxfFormHome"></div><section class="info-strip"><div class="wrap"><div class="info-inner">
   <div><span class="tag">Mida me teeme</span><h2 class="info-title">Piirdeaia ehitus Tallinnas ja Harjumaal</h2></div>
   <div><p>Ehitame puit-, metall-, võrk- ja paneelaedu Tallinnas ja Harjumaal. Mõõdistusel vaatame koos üle aiajoone, pinnase ja väravate asukohad. Toome materjali kohale, paigaldame postid ja aiasektsioonid ning reguleerime väravad. Paigaldame ka automaatväravaid ja videodomofone. Eraldi saab tellida aia lintvundamendi valamise ja betoonpostide ehituse.</p></div>
 </div></div></section>
@@ -1215,4 +1259,30 @@ var stored=read();if(stored){apply(stored.a,stored.d);if(!stored.a)clearOptional
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/assets/vercel-speed.js?v=8f03fba3"></script>
+<script>/* LuxAed fence scene behaviour. No dependencies. */
+(function(){var s=document.querySelector('.lxf');if(!s)return;
+var L=s.querySelectorAll('.lxf-box img'),st=s.querySelector('.lxf-st'),box=s.querySelector('.lxf-box'),frame=s.querySelector('.lxf-frame'),tint=s.querySelector('.lxf-tint'),dusk=s.querySelector('.lxf-dusk'),card=s.querySelector('.lxf-card'),C=s.querySelectorAll('.lxf-cap'),K=s.querySelectorAll('.lxf-ticks i'),over=s.querySelector('.lxf-over'),fh=s.nextElementSibling,N=L.length,R=matchMedia('(prefers-reduced-motion: reduce)').matches,phone=matchMedia('(max-width:760px)'),want=0,now=0,run=false,cur=0,D=0;
+if(!(fh&&fh.classList.contains('lxf-formhome')))fh=null;
+/* frames 2-10 load after the page, so the first screen stays fast */
+function loadRest(){L.forEach(function(im){if(im.dataset.srcset){im.srcset=im.dataset.srcset;im.removeAttribute('data-srcset')}if(im.decode)im.decode().catch(function(){})});}
+if(document.readyState==='complete')setTimeout(loadRest,200);else addEventListener('load',function(){setTimeout(loadRest,200)});
+/* phone with the first screen on top: all 10 steps happen while its texts scroll away (D px); then the scene stays
+   still while the form card below slides over its bottom (Y px), and only then everything scrolls on */
+function size(){if(over&&phone.matches){var H=st.offsetHeight,Y=Math.round(H*0.17);D=Math.max(H*0.5,over.offsetHeight-90);s.style.height=(H+D+Y)+'px';if(fh)fh.style.marginTop=(-Y)+'px'}else{D=0;s.style.height='';if(fh)fh.style.marginTop=''}}
+function prog(){var r=s.getBoundingClientRect();if(D)return Math.max(0,Math.min(1,-r.top/D));var h=s.offsetHeight-innerHeight;return h>0?Math.max(0,Math.min(1,-r.top/h)):1}
+function paint(v){if(over)s.classList.toggle('lxf-go',over.getBoundingClientRect().bottom<card.getBoundingClientRect().top-8);
+ var x=Math.min(N-1,v*(N-1)*(D?1.04:1.14));for(var k=1;k<N;k++){L[k].style.opacity=Math.max(0,Math.min(1,(x-(k-1))/0.7)).toFixed(3)}
+ /* evening comes evenly: a dusk layer grows with every step, and on step 10 hands over to the lit evening frame */
+ var lit=+L[N-1].style.opacity,ev=Math.min(1,x/(N-2));if(dusk)dusk.style.opacity=(0.15*ev*(1-lit)).toFixed(3);if(tint)tint.style.opacity=Math.min(1,x/(N-1)).toFixed(3);
+ var z=(1.08-0.08*v).toFixed(4);box.style.setProperty('--lxf-z',z);frame.style.setProperty('--lxf-z',z);
+ var c=v>0.97?N-1:Math.min(N-1,Math.round(Math.max(0,x-0.35)));
+ if(c!==cur){cur=c;C.forEach(function(e,j){e.classList.toggle('lxf-on',j===c)});K.forEach(function(e,j){e.classList.toggle('lxf-on',j<=c)})}}
+function tick(){now+=(want-now)*0.16;if(Math.abs(want-now)<0.0008)now=want;paint(now);if(now!==want)requestAnimationFrame(tick);else run=false}
+function on(){want=prog();if(R){now=want;paint(now);return}if(!run){run=true;requestAnimationFrame(tick)}}
+var lw=innerWidth;addEventListener('resize',function(){if(innerWidth!==lw){lw=innerWidth;size()}on()});phone.addEventListener('change',function(){size();on()});
+size();addEventListener('scroll',on,{passive:true});addEventListener('load',function(){size();on()});on()})();
+</script>
+<script>(function(){var slot=document.querySelector('.lxf-over .form-slot'),grid=slot&&slot.parentNode,home=document.getElementById('lxfFormHome'),mq=matchMedia('(max-width:760px)');if(!slot)return;
+var mc=document.querySelector('.mob-call');if(mc&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){mc.classList.toggle('lxf-off',e.isIntersecting)})},{rootMargin:'0px 0px -8% 0px'}).observe(slot)}
+function place(){if(mq.matches){if(slot.parentNode!==home)home.appendChild(slot)}else if(slot.parentNode!==grid)grid.appendChild(slot)}place();mq.addEventListener('change',place)})();</script>
 </body></html>
