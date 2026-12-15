@@ -147,7 +147,9 @@ def snippet(img_base="/img/", lang="et", overlay="<!-- LUXAED_HERO_CONTENT -->",
     imgs = []
     for i, k in enumerate(FRAMES):
         style = f' style="clip-path:{_band(BANDS[i])}"' if i in BANDS else ""
-        alt = {0: "Maja ilma aiata", 9: "Valmis aed ja värav õhtul"}.get(i, "")
+        alt = {"et": {0: "Maja ilma aiata", 9: "Valmis aed ja värav õhtul"},
+               "ru": {0: "Дом без забора", 9: "Готовый забор и ворота вечером"},
+               "en": {0: "The house without a fence", 9: "The finished fence and gate in the evening"}}[lang].get(i, "")
         aria = "" if alt else ' aria-hidden="true"'
         if i == 0:
             imgs.append(f'<img src="{img_base}lxf-0-1600.webp" srcset="{srcset(k)}" sizes="(max-width:760px) 180vw, 100vw" width="1600" height="900" alt="{alt}" fetchpriority="high" decoding="async">')
