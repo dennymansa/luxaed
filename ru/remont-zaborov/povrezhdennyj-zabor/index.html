@@ -932,7 +932,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 .price-table tbody th a:hover{color:var(--accent)}
 </style>
 <style>@media(max-width:760px){.hero-photo-bg{background-image:url('/img/luxaed-w-van-mobile.webp')!important}}</style>
-</head>
+<style id="form-wish-css">.form-wish{display:block;margin:0 0 18px}.form-wish .form-field-label b{font-weight:700}.form-wish textarea{min-height:64px}</style></head>
 <body>
 <!-- LUX_GTM_NOSCRIPT_START --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KFX8R68S" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- LUX_GTM_NOSCRIPT_END -->
 <a href="#main" class="skip-link">Перейти к содержимому</a>
@@ -973,14 +973,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
     <div class="hero-btns"><a class="btn btn-accent" href="#form">Оставить заявку →</a><a class="btn btn-ghost" href="tel:+37256958285">Позвонить +372 5695 8285</a></div>
   </div><!-- LEAD_FORM_START -->
 <div class="form-slot"><div class="form-card form-card-v2" id="form">
-  <span class="form-tag">Ремонт и диагностика</span><h2>Узнайте цену ремонта</h2><p class="form-sub">Опишите проблему и оставьте контакты. Фото помогут быстрее оценить ремонт.</p>
+  <h2>Узнайте цену ремонта</h2><p class="form-sub">Опишите проблему и оставьте контакты. Фото помогут быстрее оценить ремонт.</p>
   <form id="leadFormV2" data-form-version="2" data-lang="ru" data-default-service="remont" data-default-material="unknown" data-choose-error="Выберите, что нужно отремонтировать: забор, ворота, автоматику или домофон." novalidate>
     <input type="hidden" name="service" id="serviceField" value="remont"><input type="hidden" name="services" id="servicesField" value="remont">
     <input type="hidden" name="material" id="materialField"><input type="hidden" name="length" id="lengthField"><input type="hidden" name="gate_type" id="gateTypeField"><input type="hidden" name="automation" id="automationField">
     <input type="hidden" name="request_context" value="remont">
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="form-honeypot">
     <div class="form-fields">
-      <div class="form-question"><b>Что нужно отремонтировать?</b><span>Можно выбрать несколько</span></div><div class="project-choices" id="projectChoices"><button class="project-choice" type="button" data-service="aed" data-label="Забор" aria-pressed="false"><span class="project-choice-check" aria-hidden="true">✓</span>Забор</button><button class="project-choice" type="button" data-service="varav" data-label="Ворота" aria-pressed="false"><span class="project-choice-check" aria-hidden="true">✓</span>Ворота</button><button class="project-choice" type="button" data-service="automaatika" data-label="Автоматика" aria-pressed="false"><span class="project-choice-check" aria-hidden="true">✓</span>Автоматика</button><button class="project-choice" type="button" data-service="intercom" data-label="Домофон" aria-pressed="false"><span class="project-choice-check" aria-hidden="true">✓</span>Домофон</button></div>
+      
       <div class="form-inline-error" id="projectError" role="alert"></div>
       <div class="conditional-fields" data-condition="aed" hidden>
         <label class="ff"><span>Тип забора</span><select id="materialSelect" name="material_code"><option value="unknown" selected>Не знаю, помогите выбрать</option><option value="panel_mesh">Сетка 2D/3D</option><option value="roll_mesh">Рулонная сетка</option><option value="wood">Деревянный</option><option value="steel_picket">Металлический штакетник</option><option value="bar_metal">Прутковый металлический</option><option value="profiled_sheet">Профнастил</option><option value="other">Другой / по фотографии</option></select></label>
@@ -989,7 +989,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
       <div class="conditional-fields conditional-fields--single" data-condition="gate" hidden>
         <label class="ff"><span>Тип ворот</span><select id="gateTypeSelect" name="gate_type_code"><option value="unknown" selected>Пока не знаю</option><option value="sliding">Откатные</option><option value="swing">Распашные</option></select></label>
       </div>
-      <div class="form-question form-question--contact"><b>Как с вами связаться?</b></div>
+      <label class="form-field form-comment form-wish"><span class="form-field-label"><b>Что нужно отремонтировать?</b> <small>необязательно</small></span><textarea name="msg" placeholder="Опишите, что случилось." maxlength="1200" rows="2"></textarea></label><div class="form-question form-question--contact"><b>Как с вами связаться?</b></div>
       <div class="form-grid form-grid--contact">
         <label><span class="form-field-label">Имя *</span><input type="text" name="name" autocomplete="name" maxlength="100" required></label>
         <label><span class="form-field-label">Телефон *</span><input type="tel" name="phone" autocomplete="tel" inputmode="tel" maxlength="40" required></label>
@@ -999,7 +999,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
       <div class="photo-box"><div class="photo-box-head"><b>Фото повреждения</b><span>необязательно · до 4</span></div><p>Повреждение вблизи и издалека, шильдик привода.</p>
         <label class="photo-upload" id="photoLabelV2"><input type="file" name="photos" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" multiple id="photoInputV2"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span id="photoLabelTxtV2">Выбрать фотографии</span></label><div class="photo-previews" id="photoPreviews"></div>
       </div>
-      <label class="form-field form-comment"><span class="form-field-label">Комментарий <small>необязательно</small></span><textarea name="msg" placeholder="Опишите, что случилось." maxlength="1200"></textarea></label>
+      
       <div class="form-submit-row"><button class="btn btn-accent" type="submit">Отправить заявку на ремонт →</button></div>
       <div class="form-inline-error form-submit-error" id="formError" role="alert" aria-live="assertive"></div><div class="form-assure"><span>Ответим в течение одного рабочего дня</span><span>Цена до начала работ</span></div><p class="form-consent">После отправки формы мы обработаем данные, чтобы ответить на запрос и подготовить предложение. <a href="/ru/privaatsus/">Подробнее</a>.</p>
     </div>

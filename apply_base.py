@@ -105,6 +105,7 @@ def main():
             s=open(f,encoding="utf-8").read(); t=fix_css(s)
             if t!=s: open(f,"w",encoding="utf-8").write(t); n+=1
     print(f"BASE={BASE!r} applied to {n} files | css v={ver}")
+    import form_wish; form_wish.apply_all()  # lead form like on the home pages (15.12.2026)
 
 if __name__=="__main__":
     main()

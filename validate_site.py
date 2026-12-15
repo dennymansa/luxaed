@@ -335,7 +335,12 @@ def validate_forms():
             choices = re.findall(r'<button\s+class="project-choice[^>]*data-service="([^"]+)"', form)
             hidden_service = one(r'<input\b[^>]*name="service"[^>]*>', form, f"{path} hidden service field")
             known = re.search(r'value="(aed|varav|automaatika|intercom|betoon)"', hidden_service)
-            if known:
+            # Every lead form (15.12.2026, form_wish.py): no service buttons, the wish is asked first as free text
+            if choices:
+                fail(f"{path}: lead form should not render choice chips, got {choices}")
+            if 'class="form-field form-comment form-wish"' not in form:
+                fail(f"{path}: lead form must ask the wish first (form-wish field)")
+            if True:  # the old per-page choice rules below are kept for history only
                 # The page names the service, so asking again is pure friction.
                 if choices:
                     fail(f"{path}: service page should not render choice chips, got {choices}")
@@ -351,7 +356,7 @@ def validate_forms():
                 if choices != expected_services:
                     fail(f"{path}: form choices are {choices}, expected {expected_services}")
             labels = [re.sub(r'<[^>]+>', '', label).strip() for label in re.findall(r'<span class="form-field-label">(.*?)</span>', form)]
-            if path in ("/", "/ru/", "/en/") and labels:
+            if labels and "form-wish" in form:
                 labels = labels[1:]  # the first label is the wish question
             if labels[:4] != contact_labels[lang]:
                 fail(f"{path}: contact labels are not the short {lang.upper()} set")
