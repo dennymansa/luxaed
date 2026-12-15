@@ -18,6 +18,28 @@ GLUE_CSS = """
 .lxf-over .hero-stats .hstat:nth-child(1),.lxf-over .hero-stats .hstat:nth-child(2){display:none}
 .lxf-over .hero-stats .hstat:nth-child(3){flex:1 1 100%;text-align:left;padding-left:22px}}
 .form-wish{display:block;margin:0 0 18px}.form-wish textarea{min-height:64px}
+/* price card (in place of the old label) */
+.lxp{background:#fbf7f3;border:1px solid var(--accent-line,#ecccb9);border-radius:16px;padding:12px;margin:0 0 14px}
+.lxp-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 2px 10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-deep,#8f4022)}
+.lxp-h a{letter-spacing:0;text-transform:none;font-size:13px;color:var(--accent,#b5542e);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.lxp-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lxp-c{background:#fff;border:1px solid var(--line,#e7ddd3);border-radius:12px;padding:10px 10px 11px;text-align:center;box-shadow:0 4px 14px rgba(60,30,10,.06)}
+.lxp-n{font-size:13px;font-weight:600;color:var(--body-text,#2a1f18);line-height:1.25;margin-bottom:4px}
+.lxp-p{font-size:16px;font-weight:800;color:var(--accent,#b5542e);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* benefits row under the form: phones only (on wide screens the first screen has its own row) */
+.lxb{display:none}
+@media(max-width:760px){
+ .lxf-formhome .form-card{margin:0 12px!important;border-radius:22px!important}
+ .lxb{display:flex;margin:12px 12px 0;background:#1a1310;border-radius:18px;overflow:hidden}
+ .lxb>div{flex:1 1 0;min-width:0;padding:14px 6px 15px;text-align:center;border-right:1px solid rgba(255,255,255,.12)}
+ .lxb>div:last-child{border-right:0}
+ .lxb b{display:block;font-size:21px;font-weight:800;line-height:1.1;color:#fff}
+ .lxb span{display:block;margin-top:4px;font-size:11.5px;line-height:1.3;color:#d9c9bc}
+ .lxf-formhome{padding-bottom:20px!important}
+}
+/* nothing may widen the page on phones (iPhone side-to-side movement); the scene also only pans vertically */
+html,body{max-width:100%}body{overflow-x:hidden;overflow-x:clip}
+.lxf{overflow-x:clip;touch-action:pan-y pinch-zoom}
 """
 GLUE_JS = """(function(){var slot=document.querySelector('.lxf-over .form-slot'),grid=slot&&slot.parentNode,home=document.getElementById('lxfFormHome'),mq=matchMedia('(max-width:760px)');if(!slot)return;
 var mc=document.querySelector('.mob-call');if(mc&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){mc.classList.toggle('lxf-off',e.isIntersecting)})},{rootMargin:'0px 0px -8% 0px'}).observe(slot)}
@@ -26,6 +48,12 @@ PRELOAD = ('<link rel="preload" as="image" href="/img/lxf-0-1600.webp" imagesrcs
            'imagesizes="(max-width:760px) 180vw, 100vw" media="(min-width:761px)" fetchpriority="high">'
            '<link rel="preload" as="image" href="/img/lxf-tall-736.webp" media="(max-width:760px)" fetchpriority="high">')
 
+# Denis 15.12: price card in place of the «Tasuta konsultatsioon» label (figures only from /hinnad/), and a row of
+# benefits under the form on phones (facts already on the site)
+PRICES = {"et": ("Hinnad koos tavapaigaldusega", "Kõik hinnad →", "/hinnad/",
+                 [("Rullvõrkaed", "alates 25 €/jm"), ("3D-paneelaed", "alates 30 €/jm"),
+                  ("Puitaed", "alates 65 €/jm"), ("Liugvärav automaatikaga", "2 100–3 000 €")])}
+PERKS = {"et": [("Tasuta", "mõõdistus"), ("1 päev", "vastame tööpäeva jooksul"), ("15+", "aastat kogemust")]}
 WISH = {"et": ("Millist teenust soovite?", "valikuline", "Kirjeldage oma soovi.", "Jätke kontaktid. Ülejäänu täpsustame telefoni teel.")}
 
 
@@ -43,6 +71,15 @@ def home_form(h, lang):
     h = h.replace(anchor, wish + anchor, 1)
     h, n = re.subn(r'<p class="form-sub">[^<]*</p>', f'<p class="form-sub">{sub}</p>', h, count=1)
     assert n == 1, "sub"
+    head, more, href, items = PRICES[lang]
+    card = (f'<div class="lxp"><div class="lxp-h"><span>{head}</span><a href="{href}">{more}</a></div><div class="lxp-g">'
+            + "".join(f'<div class="lxp-c"><div class="lxp-n">{a}</div><div class="lxp-p">{b}</div></div>' for a, b in items) + '</div></div>')
+    h, n = re.subn(r'<span class="form-tag">[^<]*</span>', card, h, count=1)
+    assert n == 1, "tag"
+    perks = '<div class="lxb">' + "".join(f'<div><b>{a}</b><span>{b}</span></div>' for a, b in PERKS[lang]) + '</div>'
+    end = '</form>\n</div></div>\n<!-- LEAD_FORM_END -->'
+    assert h.count(end) == 1, "form end"
+    h = h.replace(end, '</form>\n</div>' + perks + '</div>\n<!-- LEAD_FORM_END -->', 1)
     return h
 
 
