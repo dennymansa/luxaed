@@ -53,8 +53,12 @@ PRELOAD = ('<link rel="preload" as="image" href="/img/lxf-0-1600.webp" imagesrcs
 PRICES = {"et": ("Hinnad koos tavapaigaldusega", "Kõik hinnad →", "/hinnad/",
                  [("Rullvõrkaed", "alates 25 €/jm"), ("3D-paneelaed", "alates 30 €/jm"),
                   ("Puitaed", "alates 65 €/jm"), ("Liugvärav automaatikaga", "2 100–3 000 €")])}
-PERKS = {"et": [("Tasuta", "mõõdistus"), ("1 päev", "vastame tööpäeva jooksul"), ("15+", "aastat kogemust")]}
-WISH = {"et": ("Millist teenust soovite?", "valikuline", "Kirjeldage oma soovi.", "Jätke kontaktid. Ülejäänu täpsustame telefoni teel.")}
+PERKS = {"et": [("Tasuta", "mõõdistus"), ("1 päev", "vastame tööpäeva jooksul"), ("15+", "aastat kogemust")],
+         "ru": [("Бесплатно", "замер"), ("1 день", "ответим в течение рабочего дня"), ("15+", "лет опыта мастеров")],
+         "en": [("Free", "site measurement"), ("1 day", "we reply within a working day"), ("15+", "years of experience")]}
+WISH = {"et": ("Millist teenust soovite?", "valikuline", "Kirjeldage oma soovi.", "Jätke kontaktid. Ülejäänu täpsustame telefoni teel."),
+        "ru": ("Какие работы вам нужны?", "необязательно", "Опишите пожелания.", "Оставьте контакты. Остальное уточним по телефону."),
+        "en": ("Which services do you need?", "optional", "Describe your request.", "Leave your contact details. We'll confirm the rest by phone.")}
 
 
 def home_form(h, lang):
@@ -71,9 +75,6 @@ def home_form(h, lang):
     h = h.replace(anchor, wish + anchor, 1)
     h, n = re.subn(r'<p class="form-sub">[^<]*</p>', f'<p class="form-sub">{sub}</p>', h, count=1)
     assert n == 1, "sub"
-    head, more, href, items = PRICES[lang]
-    card = (f'<div class="lxp"><div class="lxp-h"><span>{head}</span><a href="{href}">{more}</a></div><div class="lxp-g">'
-            + "".join(f'<div class="lxp-c"><div class="lxp-n">{a}</div><div class="lxp-p">{b}</div></div>' for a, b in items) + '</div></div>')
     # Denis 15.12: the price card is removed again; the old label stays out too, nothing in its place
     h, n = re.subn(r'<span class="form-tag">[^<]*</span>', '', h, count=1)
     assert n == 1, "tag"

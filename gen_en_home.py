@@ -152,6 +152,7 @@ home_inner=f'''<section class="hero">
   <p>Leave a request or call. We'll come for a free measurement and give an exact price.</p>
   <div class="hero-btns"><a class="btn btn-accent" href="#form">Get a quote →</a><a class="btn btn-ghost" href="tel:{TEL}">Call {PHONE}</a></div></div></section>'''
 page("/en/","Fence and gate installation in Tallinn | LuxAed","Fence and gate installation in Tallinn and Harju County: roll mesh from €25 per metre, 3D panels from €30, timber from €65 per metre installed. Free measurement.", home_inner, sch=lb_schema+video_schema(home_video_items("en"),"en"))
+from fence_live import apply_home; apply_home("en/index.html", "en")  # fence scene as the first screen (15.12.2026)
 
 # ---------------- EN ABOUT ----------------
 about=f'''<section class="hero hero--compact">

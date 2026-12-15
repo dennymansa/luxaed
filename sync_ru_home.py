@@ -162,3 +162,4 @@ elif n2 != 1:
 if s != orig:
     io.open(P, 'w', encoding='utf-8').write(s)
 print("sync_ru_home:", ("updated " + ", ".join(changed)) if changed else "already in sync")
+from fence_live import apply_home; apply_home("ru/index.html", "ru")  # fence scene as the first screen (15.12.2026)

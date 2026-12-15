@@ -343,15 +343,15 @@ def validate_forms():
                 # Home pages and the repair page cover several services at once,
                 # so the visitor still has to say which one they mean.
                 expected_services = [*repair_choices, "betoon"] if path == home_by_lang[lang] else repair_choices
-                if path == "/":
-                    # ET home (15.12.2026): no chips, the wish is asked first as free text (fence_live.py)
+                if path in ("/", "/ru/", "/en/"):
+                    # ET, RU and EN homes (15.12.2026): no chips, the wish is asked first as free text (fence_live.py)
                     expected_services = []
                     if 'class="form-field form-comment form-wish"' not in form:
-                        fail("/: home form must ask the wish first (form-wish field)")
+                        fail(f"{path}: home form must ask the wish first (form-wish field)")
                 if choices != expected_services:
                     fail(f"{path}: form choices are {choices}, expected {expected_services}")
             labels = [re.sub(r'<[^>]+>', '', label).strip() for label in re.findall(r'<span class="form-field-label">(.*?)</span>', form)]
-            if path == "/" and labels:
+            if path in ("/", "/ru/", "/en/") and labels:
                 labels = labels[1:]  # the first label is the wish question
             if labels[:4] != contact_labels[lang]:
                 fail(f"{path}: contact labels are not the short {lang.upper()} set")
